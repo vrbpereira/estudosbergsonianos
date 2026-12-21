@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- All editable site copy (people, research lines, meetings, contacts, nav) lives in `src/data/site.ts`; pages and components read from it and hold no content of their own. Why: the group updates content often and must find it in one place.

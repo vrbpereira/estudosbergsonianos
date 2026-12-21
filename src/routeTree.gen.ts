@@ -10,33 +10,89 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AlemDaPesquisaRouteImport } from './routes/alem-da-pesquisa'
+import { Route as LinhasDePesquisaRouteImport } from './routes/linhas-de-pesquisa'
+import { Route as PesquisadoresRouteImport } from './routes/pesquisadores'
+import { Route as ReunioesRouteImport } from './routes/reunioes'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AlemDaPesquisaRoute = AlemDaPesquisaRouteImport.update({
+  id: '/alem-da-pesquisa',
+  path: '/alem-da-pesquisa',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LinhasDePesquisaRoute = LinhasDePesquisaRouteImport.update({
+  id: '/linhas-de-pesquisa',
+  path: '/linhas-de-pesquisa',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PesquisadoresRoute = PesquisadoresRouteImport.update({
+  id: '/pesquisadores',
+  path: '/pesquisadores',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ReunioesRoute = ReunioesRouteImport.update({
+  id: '/reunioes',
+  path: '/reunioes',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/alem-da-pesquisa': typeof AlemDaPesquisaRoute
+  '/linhas-de-pesquisa': typeof LinhasDePesquisaRoute
+  '/pesquisadores': typeof PesquisadoresRoute
+  '/reunioes': typeof ReunioesRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/alem-da-pesquisa': typeof AlemDaPesquisaRoute
+  '/linhas-de-pesquisa': typeof LinhasDePesquisaRoute
+  '/pesquisadores': typeof PesquisadoresRoute
+  '/reunioes': typeof ReunioesRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/alem-da-pesquisa': typeof AlemDaPesquisaRoute
+  '/linhas-de-pesquisa': typeof LinhasDePesquisaRoute
+  '/pesquisadores': typeof PesquisadoresRoute
+  '/reunioes': typeof ReunioesRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/alem-da-pesquisa'
+    | '/linhas-de-pesquisa'
+    | '/pesquisadores'
+    | '/reunioes'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/alem-da-pesquisa'
+    | '/linhas-de-pesquisa'
+    | '/pesquisadores'
+    | '/reunioes'
+  id:
+    | '__root__'
+    | '/'
+    | '/alem-da-pesquisa'
+    | '/linhas-de-pesquisa'
+    | '/pesquisadores'
+    | '/reunioes'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AlemDaPesquisaRoute: typeof AlemDaPesquisaRoute
+  LinhasDePesquisaRoute: typeof LinhasDePesquisaRoute
+  PesquisadoresRoute: typeof PesquisadoresRoute
+  ReunioesRoute: typeof ReunioesRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +104,43 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/alem-da-pesquisa': {
+      id: '/alem-da-pesquisa'
+      path: '/alem-da-pesquisa'
+      fullPath: '/alem-da-pesquisa'
+      preLoaderRoute: typeof AlemDaPesquisaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/linhas-de-pesquisa': {
+      id: '/linhas-de-pesquisa'
+      path: '/linhas-de-pesquisa'
+      fullPath: '/linhas-de-pesquisa'
+      preLoaderRoute: typeof LinhasDePesquisaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/pesquisadores': {
+      id: '/pesquisadores'
+      path: '/pesquisadores'
+      fullPath: '/pesquisadores'
+      preLoaderRoute: typeof PesquisadoresRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/reunioes': {
+      id: '/reunioes'
+      path: '/reunioes'
+      fullPath: '/reunioes'
+      preLoaderRoute: typeof ReunioesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AlemDaPesquisaRoute: AlemDaPesquisaRoute,
+  LinhasDePesquisaRoute: LinhasDePesquisaRoute,
+  PesquisadoresRoute: PesquisadoresRoute,
+  ReunioesRoute: ReunioesRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
