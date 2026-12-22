@@ -32,16 +32,16 @@ export const coordinators: Array<Person & { email: string }> = [
 const memberDescription = "Adicionar descrição, o que pesquisa, linhas de interesse";
 
 export const members: Person[] = [
-  { name: "Aylla Johann Dias Freitas", bio: memberDescription },
-  { name: "Henrique Germano Assato", bio: memberDescription },
-  { name: "Isabela Pereira Rodrigues", bio: memberDescription },
-  { name: "Júlia Andreeta Aguirre", bio: memberDescription },
-  { name: "Mariana Sevikel Benesta", bio: memberDescription },
-  { name: "Matheus Camilo Martins", bio: memberDescription },
-  { name: "Matheus de Almeida Magalhães", bio: memberDescription },
-  { name: "Thiago Santos de Araujo", bio: memberDescription },
-  { name: "Victória Rodrigues de Brito Pereira", bio: memberDescription },
-  { name: "Vitória Carvalho Pontes", bio: memberDescription },
+  { name: "Aylla Johann Dias Freitas", role: "Graduação", bio: memberDescription },
+  { name: "Henrique Germano Assato", role: "Graduação", bio: memberDescription },
+  { name: "Isabela Pereira Rodrigues", role: "Graduação", bio: memberDescription },
+  { name: "Júlia Andreeta Aguirre", role: "Mestrado", bio: memberDescription },
+  { name: "Mariana Sevikel Benesta", role: "Graduação", bio: memberDescription },
+  { name: "Matheus Camilo Martins", role: "Graduação", bio: memberDescription },
+  { name: "Matheus de Almeida Magalhães", role: "Mestrado", bio: memberDescription },
+  { name: "Thiago Santos de Araujo", role: "Graduação", bio: memberDescription },
+  { name: "Victória Rodrigues de Brito Pereira", role: "Graduação", bio: memberDescription },
+  { name: "Vitória Carvalho Pontes", role: "Graduação", bio: memberDescription },
 ];
 
 export type ResearchLineIcon = "science" | "neuro" | "education" | "aesthetics" | "contemporary";
