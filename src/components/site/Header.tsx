@@ -3,7 +3,7 @@ import { Menu, X } from "lucide-react";
 import { useState } from "react";
 
 import { group, navItems } from "@/data/site";
-import { ConeMark } from "./ConeMark";
+import { LogoMark } from "./LogoMark";
 import { ThemeToggle } from "./ThemeToggle";
 
 export function Header() {
@@ -17,7 +17,7 @@ export function Header() {
           onClick={() => setOpen(false)}
           className="flex items-center gap-3 rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
         >
-          <ConeMark className="size-6 text-primary" />
+          <LogoMark className="size-9" />
           <span className="font-display text-xl font-extrabold tracking-tight">{group.acronym}</span>
         </Link>
 

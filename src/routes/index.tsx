@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 
-import { ConeMark } from "@/components/site/ConeMark";
+import { AnvilMark, HatMark } from "@/components/site/LogoMark";
 import { LineIcon } from "@/components/site/LineIcon";
 import { group, researchLines } from "@/data/site";
 
@@ -22,15 +22,16 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
+// Chapéu e bigorna espalhados separadamente pelo fundo, alternando entre si.
 const motifs = [
-  "left-[4%] top-[8%] size-14 -rotate-12",
-  "left-[28%] top-[4%] size-10 rotate-6",
-  "right-[30%] top-[10%] size-12 -rotate-6",
-  "right-[5%] top-[12%] size-20 rotate-12",
-  "left-[5%] top-[48%] size-16 rotate-6",
-  "right-[4%] top-[50%] size-20 -rotate-12",
-  "left-[7%] bottom-[8%] size-14 rotate-12",
-  "right-[9%] bottom-[6%] size-12 -rotate-6",
+  { Mark: HatMark, position: "left-[4%] top-[8%] w-16 -rotate-12" },
+  { Mark: AnvilMark, position: "left-[28%] top-[4%] w-12 rotate-6" },
+  { Mark: HatMark, position: "right-[30%] top-[9%] w-12 -rotate-6" },
+  { Mark: AnvilMark, position: "right-[5%] top-[12%] w-24 rotate-12" },
+  { Mark: AnvilMark, position: "left-[5%] top-[48%] w-20 rotate-6" },
+  { Mark: HatMark, position: "right-[4%] top-[50%] w-20 -rotate-12" },
+  { Mark: HatMark, position: "left-[7%] bottom-[8%] w-16 rotate-12" },
+  { Mark: AnvilMark, position: "right-[9%] bottom-[6%] w-14 -rotate-6" },
 ];
 
 function Index() {
@@ -38,8 +39,8 @@ function Index() {
     <>
       <section className="relative overflow-hidden">
         <div aria-hidden="true" className="pointer-events-none absolute inset-0 hidden text-foreground/8 md:block">
-          {motifs.map((position) => (
-            <ConeMark key={position} className={`absolute ${position}`} />
+          {motifs.map(({ Mark, position }) => (
+            <Mark key={position} className={`absolute h-auto ${position}`} />
           ))}
         </div>
         <div className="relative mx-auto max-w-3xl px-6 py-20 text-center md:py-28">
