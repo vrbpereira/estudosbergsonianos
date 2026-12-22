@@ -82,8 +82,8 @@
   --color-brand-light: var(--brand-light);
   --font-sans: "Agrandir", "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Flatory Serif", "Playfair Display", Georgia, serif;
-  --font-subtitle: "Montserrat", ui-sans-serif, system-ui, sans-serif;
-  --font-mono: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-subtitle: "Lora", Georgia, serif;
+  --font-mono: "Lora", Georgia, serif;
   --shadow-glow: 0 0 0 2px color-mix(in oklab, var(--primary) 55%, transparent),
     0 0 24px -2px color-mix(in oklab, var(--primary) 60%, transparent);
 }
