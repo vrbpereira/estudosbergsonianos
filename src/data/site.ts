@@ -107,8 +107,8 @@ export const meeting = {
   title: "Encontro de Leitura do GIEB",
   description:
     "Encontro quinzenal para leitura comentada de textos de Bergson, apresentação de pesquisas em andamento e planejamento das atividades do grupo.",
-  day: "Quinta-feira",
-  time: "18:00",
+  day: "Sexta-feira",
+  time: "17:00",
   frequency: "Quinzenal",
   format: "A1-L103 (Campus SBC)",
 };
