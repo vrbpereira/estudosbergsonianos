@@ -13,9 +13,9 @@ export function Footer() {
               <li key={person.email}>
                 <a
                   href={`mailto:${person.email}`}
-                  className="grid grid-cols-[auto_minmax(0,1fr)] items-center gap-4 rounded-xl border border-footer-foreground/30 bg-footer-foreground/10 px-4 py-4 backdrop-blur-sm transition-colors hover:bg-footer-foreground/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-footer-foreground"
+                  className="grid grid-cols-[auto_minmax(0,1fr)] items-center gap-4 rounded-md border border-footer-foreground/30 bg-footer-foreground/10 px-4 py-4 backdrop-blur-sm transition-colors hover:bg-footer-foreground/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-footer-foreground"
                 >
-                  <span className="inline-flex size-10 shrink-0 items-center justify-center rounded-lg border border-footer-foreground/30 bg-footer-foreground/15">
+                  <span className="inline-flex size-10 shrink-0 items-center justify-center rounded-sm border border-footer-foreground/30 bg-footer-foreground/15">
                     <Mail className="size-4" />
                   </span>
                   <span className="min-w-0">

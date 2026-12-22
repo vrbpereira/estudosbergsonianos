@@ -35,8 +35,8 @@ function Reunioes() {
       <div className="mx-auto max-w-6xl px-6 py-16">
         <section>
           <SectionHeading eyebrow="Agenda" title="Reuniões do Grupo" />
-          <div className="mt-8 grid gap-6 rounded-2xl border border-primary/30 bg-linear-to-r from-accent via-card to-accent p-6 md:grid-cols-[auto_minmax(0,1fr)_auto] md:items-center md:gap-8 md:p-8">
-            <span className="inline-flex size-16 items-center justify-center rounded-xl border border-primary/40 bg-primary/15 text-primary">
+          <div className="mt-8 grid gap-6 rounded-md border border-primary/30 bg-card p-6 md:grid-cols-[auto_minmax(0,1fr)_auto] md:items-center md:gap-8 md:p-8">
+            <span className="inline-flex size-16 items-center justify-center rounded-md border border-primary/40 bg-primary/15 text-primary">
               <CalendarClock className="size-7" />
             </span>
             <div className="min-w-0">
@@ -70,7 +70,7 @@ function Reunioes() {
             {readings.map((reading, index) => (
               <li
                 key={reading.title}
-                className="grid gap-4 rounded-2xl border border-border bg-card p-6 sm:grid-cols-[auto_minmax(0,1fr)_auto] sm:items-center sm:gap-6"
+                className="grid gap-4 rounded-md border border-border bg-card p-6 sm:grid-cols-[auto_minmax(0,1fr)_auto] sm:items-center sm:gap-6"
               >
                 <span className="font-mono text-sm font-bold text-primary">
                   {String(index + 1).padStart(2, "0")} · {reading.year}
@@ -82,8 +82,8 @@ function Reunioes() {
                 <span
                   className={
                     reading.status === "Em leitura"
-                      ? "w-fit rounded-full bg-primary px-3 py-1 font-display text-xs font-semibold text-primary-foreground"
-                      : "w-fit rounded-full bg-secondary px-3 py-1 font-display text-xs font-semibold text-secondary-foreground"
+                      ? "w-fit rounded-sm bg-primary px-3 py-1 font-display text-xs font-semibold text-primary-foreground"
+                      : "w-fit rounded-sm bg-secondary px-3 py-1 font-display text-xs font-semibold text-secondary-foreground"
                   }
                 >
                   {reading.status}
@@ -94,7 +94,7 @@ function Reunioes() {
         </section>
 
         {contact ? (
-          <section className="mt-20 rounded-2xl border border-border bg-surface p-8">
+          <section className="mt-20 rounded-md border border-border bg-surface p-8">
             <p className="eyebrow text-xs!">Participe</p>
             <h2 className="mt-2 text-2xl font-bold">Como participar</h2>
             <p className="mt-3 max-w-2xl leading-relaxed text-muted-foreground">
@@ -103,7 +103,7 @@ function Reunioes() {
             </p>
             <a
               href={`mailto:${contact.email}`}
-              className="mt-6 inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 font-display text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+              className="mt-6 inline-flex items-center gap-2 rounded-md bg-primary px-6 py-3 font-display text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
             >
               <Mail className="size-4" />
               Escrever para a coordenação

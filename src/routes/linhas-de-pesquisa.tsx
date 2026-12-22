@@ -38,7 +38,7 @@ function LinhasDePesquisa() {
             <AccordionItem
               key={line.title}
               value={line.title}
-              className="rounded-2xl border border-border bg-card px-6 data-[state=open]:border-primary/40"
+              className="rounded-md border border-border bg-card px-6 data-[state=open]:border-primary/40"
             >
               <AccordionTrigger className="gap-4 py-5 hover:no-underline">
                 <span className="grid min-w-0 flex-1 grid-cols-[auto_minmax(0,1fr)] items-center gap-4">
@@ -61,7 +61,7 @@ function LinhasDePesquisa() {
                         {line.topics.map((topic) => (
                           <li
                             key={topic}
-                            className="rounded-full bg-secondary px-3 py-1 text-sm text-secondary-foreground"
+                            className="rounded-sm bg-secondary px-3 py-1 text-sm text-secondary-foreground"
                           >
                             {topic}
                           </li>

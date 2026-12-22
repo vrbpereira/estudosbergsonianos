@@ -13,7 +13,7 @@ const icons = {
 export function LineIcon({ icon }: { icon: ResearchLineIcon }) {
   const Icon = icons[icon];
   return (
-    <span className="inline-flex size-10 shrink-0 items-center justify-center rounded-lg border border-primary/40 bg-accent text-primary">
+    <span className="inline-flex size-10 shrink-0 items-center justify-center rounded-md border border-primary/40 bg-accent text-primary">
       <Icon className="size-5" />
     </span>
   );

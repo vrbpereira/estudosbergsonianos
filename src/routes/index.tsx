@@ -52,14 +52,14 @@ function Index() {
           <div className="mt-10 flex flex-wrap justify-center gap-3">
             <Link
               to="/linhas-de-pesquisa"
-              className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 font-display text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+              className="inline-flex items-center gap-2 rounded-md bg-primary px-6 py-3 font-display text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
             >
               Conheça as linhas de pesquisa
               <ArrowRight className="size-4" />
             </Link>
             <Link
               to="/reunioes"
-              className="inline-flex items-center rounded-full border border-border bg-secondary px-6 py-3 font-display text-sm font-semibold text-secondary-foreground transition-colors hover:bg-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+              className="inline-flex items-center rounded-md border border-border bg-secondary px-6 py-3 font-display text-sm font-semibold text-secondary-foreground transition-colors hover:bg-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
             >
               Participe das reuniões
             </Link>
@@ -76,7 +76,7 @@ function Index() {
               <li key={line.title}>
                 <Link
                   to="/linhas-de-pesquisa"
-                  className="flex h-full flex-col rounded-2xl border border-border bg-card p-6 transition-colors hover:border-primary/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+                  className="flex h-full flex-col rounded-md border border-border bg-card p-6 transition-colors hover:border-primary/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
                 >
                   <LineIcon icon={line.icon} />
                   <h3 className="mt-4 text-lg font-semibold">{line.title}</h3>

@@ -39,7 +39,7 @@ function AlemDaPesquisa() {
             <SectionHeading eyebrow="Para começar" title="Por onde começar a ler Bergson" />
             <ol className="mt-8 grid gap-4 md:grid-cols-2">
               {startingPoints.map((book, index) => (
-                <li key={book.title} className="rounded-2xl border border-border bg-card p-6">
+                <li key={book.title} className="rounded-md border border-border bg-card p-6">
                   <p className="font-mono text-sm font-bold text-primary">
                     {String(index + 1).padStart(2, "0")} · {book.year}
                   </p>

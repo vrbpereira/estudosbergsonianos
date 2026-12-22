@@ -15,11 +15,11 @@ function initials(name: string) {
 
 export function PersonCard({ person }: { person: Person }) {
   return (
-    <article className="flex flex-col rounded-2xl border border-border bg-card p-6">
+    <article className="flex flex-col rounded-md border border-border bg-card p-6">
       <div className="grid grid-cols-[auto_minmax(0,1fr)] items-center gap-4">
         <span
           aria-hidden="true"
-          className="inline-flex size-18 shrink-0 items-center justify-center rounded-full bg-accent font-display text-xl font-bold text-accent-foreground shadow-(--shadow-glow)"
+          className="inline-flex size-18 shrink-0 items-center justify-center rounded-md bg-accent font-display text-xl font-bold text-accent-foreground"
         >
           {initials(person.name)}
         </span>

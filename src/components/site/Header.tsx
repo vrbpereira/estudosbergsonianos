@@ -15,7 +15,7 @@ export function Header() {
         <Link
           to="/"
           onClick={() => setOpen(false)}
-          className="flex items-center gap-3 rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
+          className="flex items-center gap-3 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
         >
           <LogoMark className="size-9" />
           <span className="font-display text-xl font-extrabold tracking-tight">{group.acronym}</span>
@@ -44,7 +44,7 @@ export function Header() {
             aria-expanded={open}
             aria-controls="menu-movel"
             aria-label={open ? "Fechar menu" : "Abrir menu"}
-            className="inline-flex size-9 items-center justify-center rounded-full text-foreground hover:bg-secondary lg:hidden"
+            className="inline-flex size-9 items-center justify-center rounded-md text-foreground hover:bg-secondary lg:hidden"
           >
             {open ? <X className="size-5" /> : <Menu className="size-5" />}
           </button>
@@ -60,7 +60,7 @@ export function Header() {
                   to={item.to}
                   activeOptions={{ exact: true }}
                   onClick={() => setOpen(false)}
-                  className="block rounded-md px-2 py-3 text-base font-medium text-muted-foreground hover:text-foreground"
+                  className="block rounded-sm px-2 py-3 text-base font-medium text-muted-foreground hover:text-foreground"
                   activeProps={{ className: "text-primary!" }}
                 >
                   {item.label}
