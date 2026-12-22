@@ -113,13 +113,13 @@ export const meeting = {
 
 export const readings = [
   {
-    status: "Em leitura",
+    status: "Leitura concluída",
     title: "Ensaio sobre os dados imediatos da consciência",
     year: "1889",
     note: "Capítulos sobre a intensidade dos estados psicológicos e a ideia de duração.",
   },
   {
-    status: "A seguir",
+    status: "Em leitura",
     title: "Introdução à Metafísica",
     year: "1903",
     note: "Texto breve em que Bergson apresenta a intuição como método da filosofia.",

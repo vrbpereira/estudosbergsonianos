@@ -81,7 +81,7 @@ function Reunioes() {
                 </div>
                 <span
                   className={
-                    index === 0
+                    reading.status === "Em leitura"
                       ? "w-fit rounded-full bg-primary px-3 py-1 font-display text-xs font-semibold text-primary-foreground"
                       : "w-fit rounded-full bg-secondary px-3 py-1 font-display text-xs font-semibold text-secondary-foreground"
                   }
