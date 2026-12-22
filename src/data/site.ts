@@ -32,16 +32,16 @@ export const coordinators: Array<Person & { email: string }> = [
 const memberDescription = "Adicionar descrição, o que pesquisa, linhas de interesse";
 
 export const members: Person[] = [
-  { name: "Aylla Johann Dias Freitas", role: "Graduação", bio: memberDescription },
-  { name: "Henrique Germano Assato", role: "Graduação", bio: memberDescription },
-  { name: "Isabela Pereira Rodrigues", role: "Graduação", bio: memberDescription },
-  { name: "Júlia Andreeta Aguirre", role: "Mestrado", bio: memberDescription },
-  { name: "Mariana Sevikel Benesta", role: "Graduação", bio: memberDescription },
-  { name: "Matheus Camilo Martins", role: "Graduação", bio: memberDescription },
-  { name: "Matheus de Almeida Magalhães", role: "Mestrado", bio: memberDescription },
-  { name: "Thiago Santos de Araujo", role: "Graduação", bio: memberDescription },
-  { name: "Victória Rodrigues de Brito Pereira", role: "Graduação", bio: memberDescription },
-  { name: "Vitória Carvalho Pontes", role: "Graduação", bio: memberDescription },
+  { name: "Aylla Johann Dias Freitas", role: "Graduanda em Neurociência", bio: memberDescription },
+  { name: "Henrique Germano Assato", role: "Graduando em Filosofia", bio: memberDescription },
+  { name: "Isabela Pereira Rodrigues", role: "Graduanda em Ciência da Computação e Filosofia", bio: memberDescription },
+  { name: "Júlia Andreeta Aguirre", role: "Mestranda em Filosofia", bio: memberDescription },
+  { name: "Mariana Sevikel Benesta", role: "Graduanda em Planejamento Territorial", bio: memberDescription },
+  { name: "Matheus Camilo Martins", role: "Graduande em Planejamento Territorial", bio: memberDescription },
+  { name: "Matheus de Almeida Magalhães", role: "Mestrando em Filosofia", bio: memberDescription },
+  { name: "Thiago Santos de Araujo", role: "Graduando em Filosofia", bio: memberDescription },
+  { name: "Victória Rodrigues de Brito Pereira", role: "Graduanda em Neurociência e Filosofia", bio: memberDescription },
+  { name: "Vitória Carvalho Pontes", role: "Graduanda em Relações Internacionais", bio: memberDescription },
 ];
 
 export type ResearchLineIcon = "science" | "neuro" | "education" | "aesthetics" | "contemporary";
