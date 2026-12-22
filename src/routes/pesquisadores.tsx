@@ -29,11 +29,11 @@ function Pesquisadores() {
         <SectionHeading
           eyebrow="Liderança"
           title="Coordenação"
-          aside={`${coordinators.length} ${coordinators.length === 1 ? "coordenador" : "coordenadores"}`}
+          aside={`${coordinators.length} ${coordinators.length === 1 ? "coordenadora" : "coordenadores"}`}
         />
         <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {coordinators.map((person) => (
-            <PersonCard key={person.email} person={person} />
+            <PersonCard key={person.name} person={person} />
           ))}
         </div>
       </section>
@@ -46,7 +46,7 @@ function Pesquisadores() {
         />
         <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {members.map((person) => (
-            <PersonCard key={person.email} person={person} />
+            <PersonCard key={person.name} person={person} />
           ))}
         </div>
       </section>

@@ -6,65 +6,40 @@ export const group = {
   tagline: "Grupo de pesquisa em filosofia",
   intro:
     "Somos um grupo de pesquisa recém-formado, dedicado à leitura e à discussão da obra de Henri Bergson e de seus desdobramentos contemporâneos. Reunimos pesquisadoras e pesquisadores de diferentes áreas em torno de questões como a duração, a memória, a vida e a criação. Nossas linhas de pesquisa investigam as intersecções do pensamento bergsoniano com a ciência, a neurociência, a educação e a estética, além de seus desdobramentos na filosofia contemporânea.",
-  location: "Departamento e universidade (a informar)",
-  since: "2026",
+  location: "Universidade Federal do ABC, São Bernardo do Campo - SP",
+  since: "2025",
 };
 
 export type Person = {
   name: string;
-  role: string;
+  role?: string;
   bio: string;
-  line: string;
-  email: string;
+  line?: string;
+  email?: string;
   lattes?: string;
 };
 
-export const coordinators: Person[] = [
+export const coordinators: Array<Person & { email: string }> = [
   {
-    name: "Profa. Helena Marcondes",
+    name: "Profa. Marinê de Souza Pereira",
     role: "Coordenadora",
-    bio: "Pesquisa a noção de duração e a crítica bergsoniana ao tempo espacializado, com interesse nas relações entre filosofia e psicologia.",
-    line: "Filosofia contemporânea",
-    email: "coordenacao1@exemplo.edu.br",
-  },
-  {
-    name: "Prof. Rafael Antunes",
-    role: "Coordenador",
-    bio: "Estuda a teoria da memória e da percepção em Matéria e Memória e seu diálogo com as ciências cognitivas contemporâneas.",
-    line: "Intersecção com neurociência",
-    email: "coordenacao2@exemplo.edu.br",
+    bio: "Possui graduação (2000), mestrado (2004) e doutorado (2011) em Filosofia pela Universidade de São Paulo (USP-SP). É professora de Estética no curso de Filosofia da UFABC. Desenvolve pesquisa nas áreas de Estética e Filosofia Contemporânea.",
+    line: "Estética e Filosofia Contemporânea",
+    email: "marine.pereira@ufabc.edu.br",
   },
 ];
 
+const memberDescription = "Adicionar descrição, o que pesquisa, linhas de interesse";
+
 export const members: Person[] = [
-  {
-    name: "Clara Meirelles",
-    role: "Doutorado",
-    bio: "Investiga a ideia de impulso vital e a filosofia da biologia em A Evolução Criadora.",
-    line: "Intersecção com ciência",
-    email: "membro1@exemplo.edu.br",
-  },
-  {
-    name: "Tomás Figueira",
-    role: "Mestrado",
-    bio: "Estuda a intuição como método filosófico e os limites da linguagem conceitual.",
-    line: "Filosofia contemporânea",
-    email: "membro2@exemplo.edu.br",
-  },
-  {
-    name: "Lívia Sarmento",
-    role: "Mestrado",
-    bio: "Pesquisa a recepção de Bergson no cinema e na literatura do século XX.",
-    line: "Intersecção com estética",
-    email: "membro3@exemplo.edu.br",
-  },
-  {
-    name: "Caio Bittencourt",
-    role: "Iniciação Científica",
-    bio: "Estuda o esforço intelectual e a atenção como chaves para pensar a aprendizagem.",
-    line: "Intersecção com educação",
-    email: "membro4@exemplo.edu.br",
-  },
+  { name: "Henrique Germano Assato", bio: memberDescription },
+  { name: "Isabela Pereira Rodrigues", bio: memberDescription },
+  { name: "Júlia Andreeta Aguirre", bio: memberDescription },
+  { name: "Matheus Camilo Martins", bio: memberDescription },
+  { name: "Matheus de Almeida Magalhães", bio: memberDescription },
+  { name: "Thiago Santos de Araujo", bio: memberDescription },
+  { name: "Victória Rodrigues de Brito Pereira", bio: memberDescription },
+  { name: "Vitória Carvalho Pontes", bio: memberDescription },
 ];
 
 export type ResearchLineIcon = "science" | "neuro" | "education" | "aesthetics" | "contemporary";
@@ -133,7 +108,7 @@ export const meeting = {
   day: "Quinta-feira",
   time: "18:00",
   frequency: "Quinzenal",
-  format: "Presencial, com transmissão online",
+  format: "A1-L103 (Campus SBC)",
 };
 
 export const readings = [
@@ -145,9 +120,9 @@ export const readings = [
   },
   {
     status: "A seguir",
-    title: "Matéria e Memória",
-    year: "1896",
-    note: "A seleção das imagens, as duas formas da memória e o cone da memória.",
+    title: "Introdução à Metafísica",
+    year: "1903",
+    note: "Texto breve em que Bergson apresenta a intuição como método da filosofia.",
   },
   {
     status: "Previsto",
@@ -157,44 +132,21 @@ export const readings = [
   },
 ];
 
-export const outreach = [
-  {
-    icon: "talks" as const,
-    title: "Ciclo de conferências abertas",
-    text: "Convidamos pesquisadoras e pesquisadores de diferentes áreas para conferências públicas sobre temas bergsonianos.",
-  },
-  {
-    icon: "reading" as const,
-    title: "Leituras abertas à comunidade",
-    text: "Sessões de leitura introdutória de Bergson, sem pré-requisitos, para estudantes e público interessado.",
-  },
-  {
-    icon: "schools" as const,
-    title: "Filosofia nas escolas",
-    text: "Oficinas sobre tempo, memória e criação para estudantes do ensino médio, em parceria com professores.",
-  },
-];
+export const extension = {
+  title: "Extensão",
+  description: "Estamos elaborando as atividades de extensão do grupo. Em breve, divulgaremos mais informações.",
+};
 
 export const startingPoints = [
-  {
-    title: "O Riso",
-    year: "1900",
-    text: "Um ensaio curto e acessível sobre o cômico: boa porta de entrada para o estilo de Bergson.",
-  },
-  {
-    title: "Introdução à Metafísica",
-    year: "1903",
-    text: "Texto breve em que Bergson apresenta a intuição como método da filosofia.",
-  },
   {
     title: "Ensaio sobre os dados imediatos da consciência",
     year: "1889",
     text: "A primeira grande obra, onde aparece a noção de duração e a discussão sobre a liberdade.",
   },
   {
-    title: "Matéria e Memória",
-    year: "1896",
-    text: "O estudo da relação entre corpo e espírito a partir do problema da memória.",
+    title: "Introdução à Metafísica",
+    year: "1903",
+    text: "Texto breve em que Bergson apresenta a intuição como método da filosofia.",
   },
 ];
 

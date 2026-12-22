@@ -25,30 +25,36 @@ export function PersonCard({ person }: { person: Person }) {
         </span>
         <div className="min-w-0">
           <h3 className="text-lg font-semibold">{person.name}</h3>
-          <p className="text-sm font-medium text-primary">{person.role}</p>
+          {person.role ? <p className="text-sm font-medium text-primary">{person.role}</p> : null}
         </div>
       </div>
       <p className="mt-5 text-[0.9375rem] leading-relaxed text-muted-foreground">{person.bio}</p>
-      <ul className="mt-auto space-y-2.5 border-t border-border pt-5 text-[0.9375rem] text-muted-foreground [article>&]:mt-6">
-        <li className="flex items-start gap-2.5">
-          <BookOpen className="mt-1 size-4 shrink-0 text-primary" />
-          <span>{person.line}</span>
-        </li>
-        <li className="flex items-start gap-2.5">
-          <Mail className="mt-1 size-4 shrink-0 text-primary" />
-          <a href={`mailto:${person.email}`} className="min-w-0 break-words hover:text-foreground hover:underline">
-            {person.email}
-          </a>
-        </li>
-        {person.lattes ? (
-          <li className="flex items-start gap-2.5">
-            <ExternalLink className="mt-1 size-4 shrink-0 text-primary" />
-            <a href={person.lattes} target="_blank" rel="noreferrer" className="hover:text-foreground hover:underline">
-              Currículo Lattes
-            </a>
-          </li>
-        ) : null}
-      </ul>
+      {person.line || person.email || person.lattes ? (
+        <ul className="mt-auto space-y-2.5 border-t border-border pt-5 text-[0.9375rem] text-muted-foreground [article>&]:mt-6">
+          {person.line ? (
+            <li className="flex items-start gap-2.5">
+              <BookOpen className="mt-1 size-4 shrink-0 text-primary" />
+              <span>{person.line}</span>
+            </li>
+          ) : null}
+          {person.email ? (
+            <li className="flex items-start gap-2.5">
+              <Mail className="mt-1 size-4 shrink-0 text-primary" />
+              <a href={`mailto:${person.email}`} className="min-w-0 break-words hover:text-foreground hover:underline">
+                {person.email}
+              </a>
+            </li>
+          ) : null}
+          {person.lattes ? (
+            <li className="flex items-start gap-2.5">
+              <ExternalLink className="mt-1 size-4 shrink-0 text-primary" />
+              <a href={person.lattes} target="_blank" rel="noreferrer" className="hover:text-foreground hover:underline">
+                Currículo Lattes
+              </a>
+            </li>
+          ) : null}
+        </ul>
+      ) : null}
     </article>
   );
 }
