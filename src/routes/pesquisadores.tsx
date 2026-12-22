@@ -31,7 +31,7 @@ function Pesquisadores() {
           title="Coordenação"
           aside={`${coordinators.length} ${coordinators.length === 1 ? "coordenadora" : "coordenadores"}`}
         />
-        <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-8 grid gap-6">
           {coordinators.map((person) => (
             <PersonCard key={person.name} person={person} />
           ))}
@@ -44,7 +44,7 @@ function Pesquisadores() {
           title="Membros Ativos"
           aside={`${members.length} ${members.length === 1 ? "membro" : "membros"}`}
         />
-        <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-8 grid gap-6">
           {members.map((person) => (
             <PersonCard key={person.name} person={person} />
           ))}
