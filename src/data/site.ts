@@ -63,7 +63,12 @@ export const researchLines: ResearchLine[] = [
     description:
       "Estudamos como Bergson pensa com as ciências de seu tempo e o que essa conversa ainda oferece hoje: a filosofia da vida e a evolução, a crítica ao mecanicismo e ao finalismo e o debate sobre o tempo com a física da relatividade.",
     topics: ["Tempo da física e duração", "Vida, evolução e impulso vital", "Mecanicismo e finalismo"],
-    works: ["A Evolução Criadora (1907)", "Duração e Simultaneidade (1922)"],
+    works: [
+      "A Evolução Criadora (1907)",
+      "Duração e Simultaneidade (1922)",
+      "Ensaio sobre os dados imediatos da consciência (1889)",
+      "O real e o possível, em O Pensamento e o Movente (1934)",
+    ],
   },
   {
     icon: "neuro",
@@ -72,7 +77,11 @@ export const researchLines: ResearchLine[] = [
     description:
       "Lemos a teoria bergsoniana da memória e da percepção em conversa com as neurociências e as ciências cognitivas, discutindo o papel do cérebro na ação, as formas da memória e os limites da localização das lembranças.",
     topics: ["Memória-hábito e lembrança pura", "Cérebro, ação e percepção", "Atenção e reconhecimento"],
-    works: ["Matéria e Memória (1896)", "A Energia Espiritual (1919)"],
+    works: [
+      "Matéria e Memória (1896)",
+      "Ensaio sobre os dados imediatos da consciência (1889)",
+      "O real e o possível, em O Pensamento e o Movente (1934)",
+    ],
   },
   {
     icon: "education",
@@ -80,8 +89,8 @@ export const researchLines: ResearchLine[] = [
     summary: "Tempo de aprender, atenção e criação na formação.",
     description:
       "Investigamos o que as noções de duração, esforço intelectual e intuição permitem pensar sobre o ensino e a aprendizagem, e revisitamos os textos em que Bergson, ele próprio professor, reflete sobre a educação.",
-    topics: ["Duração e ritmos de aprendizagem", "Esforço intelectual e atenção", "Criação e formação"],
-    works: ["O bom senso e os estudos clássicos (1895)", "O esforço intelectual, em A Energia Espiritual (1919)"],
+    topics: ["Esforço intelectual e atenção", "Criação e formação"],
+    works: ["Preencher obras de referência"],
   },
   {
     icon: "aesthetics",
@@ -90,7 +99,11 @@ export const researchLines: ResearchLine[] = [
     description:
       "Exploramos a reflexão de Bergson sobre o riso e sobre a arte como ampliação da percepção, e acompanhamos sua presença na literatura, nas artes visuais e no pensamento sobre o cinema.",
     topics: ["O cômico e o riso", "Arte e percepção da mudança", "Bergson, literatura e cinema"],
-    works: ["O Riso (1900)", "A percepção da mudança, em O Pensamento e o Movente (1934)"],
+    works: [
+      "O Riso (1900)",
+      "A percepção da mudança, em O Pensamento e o Movente (1934)",
+      "Ensaio sobre os dados imediatos da consciência (1889)",
+    ],
   },
   {
     icon: "contemporary",
