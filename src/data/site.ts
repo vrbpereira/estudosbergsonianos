@@ -98,11 +98,12 @@ export const researchLines: ResearchLine[] = [
     summary: "Arte, percepção e o cômico; Bergson na literatura e no cinema.",
     description:
       "Exploramos a reflexão de Bergson sobre o riso e sobre a arte como ampliação da percepção, e acompanhamos sua presença na literatura, nas artes visuais e no pensamento sobre o cinema.",
-    topics: ["O cômico e o riso", "Arte e percepção da mudança", "Bergson, literatura e cinema"],
+    topics: ["Preencher temas"],
     works: [
       "O Riso (1900)",
       "A percepção da mudança, em O Pensamento e o Movente (1934)",
       "Ensaio sobre os dados imediatos da consciência (1889)",
+      "Outras",
     ],
   },
   {
