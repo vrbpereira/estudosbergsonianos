@@ -1,24 +1,17 @@
 import { Moon, Sun } from "lucide-react";
 import { useEffect, useState } from "react";
 
-function syncFavicon(dark: boolean) {
-  document.querySelector<HTMLLinkElement>('link[rel="icon"]')?.setAttribute("href", dark ? "/favicon-white.png" : "/favicon.png");
-}
-
 export function ThemeToggle() {
   const [dark, setDark] = useState(true);
 
   useEffect(() => {
-    const isDark = document.documentElement.classList.contains("dark");
-    setDark(isDark);
-    syncFavicon(isDark);
+    setDark(document.documentElement.classList.contains("dark"));
   }, []);
 
   function toggle() {
     const next = !dark;
     setDark(next);
     document.documentElement.classList.toggle("dark", next);
-    syncFavicon(next);
     try {
       window.localStorage.setItem("gieb-theme", next ? "dark" : "light");
     } catch {

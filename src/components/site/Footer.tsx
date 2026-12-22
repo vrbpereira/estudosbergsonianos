@@ -19,7 +19,7 @@ export function Footer() {
                     <Mail className="size-4" />
                   </span>
                   <span className="min-w-0">
-                    <span className="block truncate font-display font-semibold">{person.name}</span>
+                    <span className="block truncate font-subtitle font-semibold">{person.name}</span>
                     <span className="block truncate text-sm text-footer-foreground/90">{person.email}</span>
                   </span>
                 </a>

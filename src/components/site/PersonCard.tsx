@@ -19,13 +19,13 @@ export function PersonCard({ person }: { person: Person }) {
       <div className="grid grid-cols-[auto_minmax(0,1fr)] items-center gap-4">
         <span
           aria-hidden="true"
-          className="inline-flex size-18 shrink-0 items-center justify-center rounded-md bg-accent font-display text-xl font-bold text-accent-foreground"
+          className="inline-flex size-18 shrink-0 items-center justify-center rounded-md bg-accent font-subtitle text-xl font-bold text-accent-foreground"
         >
           {initials(person.name)}
         </span>
         <div className="min-w-0">
           <h3 className="text-lg font-semibold">{person.name}</h3>
-          {person.role ? <p className="text-sm font-medium text-primary">{person.role}</p> : null}
+          {person.role ? <p className="font-subtitle text-sm font-medium text-primary">{person.role}</p> : null}
         </div>
       </div>
       <p className="mt-5 text-[0.9375rem] leading-relaxed text-muted-foreground">{person.bio}</p>

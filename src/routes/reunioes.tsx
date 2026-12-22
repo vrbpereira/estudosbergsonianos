@@ -55,7 +55,7 @@ function Reunioes() {
             </div>
             <div className="border-t border-border pt-5 md:border-t-0 md:border-l md:pt-0 md:pl-8 md:text-right">
               <p className="font-mono text-xs tracking-widest text-primary uppercase">Dia</p>
-              <p className="mt-1 font-display text-lg font-bold">{meeting.day}</p>
+              <p className="mt-1 font-subtitle text-lg font-bold">{meeting.day}</p>
               <p className="mt-1 flex items-center gap-2 font-mono text-lg font-bold text-primary md:justify-end">
                 <Clock className="size-4" />
                 {meeting.time}
@@ -82,8 +82,8 @@ function Reunioes() {
                 <span
                   className={
                     reading.status === "Em leitura"
-                      ? "w-fit rounded-sm bg-primary px-3 py-1 font-display text-xs font-semibold text-primary-foreground"
-                      : "w-fit rounded-sm bg-secondary px-3 py-1 font-display text-xs font-semibold text-secondary-foreground"
+                      ? "w-fit rounded-sm bg-primary px-3 py-1 font-subtitle text-xs font-semibold text-primary-foreground"
+                      : "w-fit rounded-sm bg-secondary px-3 py-1 font-subtitle text-xs font-semibold text-secondary-foreground"
                   }
                 >
                   {reading.status}
@@ -103,7 +103,7 @@ function Reunioes() {
             </p>
             <a
               href={`mailto:${contact.email}`}
-              className="mt-6 inline-flex items-center gap-2 rounded-md bg-primary px-6 py-3 font-display text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+              className="mt-6 inline-flex items-center gap-2 rounded-md bg-primary px-6 py-3 font-subtitle text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
             >
               <Mail className="size-4" />
               Escrever para a coordenação

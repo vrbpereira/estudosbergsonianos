@@ -52,14 +52,14 @@ function Index() {
           <div className="mt-10 flex flex-wrap justify-center gap-3">
             <Link
               to="/linhas-de-pesquisa"
-              className="inline-flex items-center gap-2 rounded-md bg-primary px-6 py-3 font-display text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+              className="inline-flex items-center gap-2 rounded-md bg-primary px-6 py-3 font-subtitle text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
             >
               Conheça as linhas de pesquisa
               <ArrowRight className="size-4" />
             </Link>
             <Link
               to="/reunioes"
-              className="inline-flex items-center rounded-md border border-border bg-secondary px-6 py-3 font-display text-sm font-semibold text-secondary-foreground transition-colors hover:bg-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+              className="inline-flex items-center rounded-md border border-border bg-secondary px-6 py-3 font-subtitle text-sm font-semibold text-secondary-foreground transition-colors hover:bg-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
             >
               Participe das reuniões
             </Link>
