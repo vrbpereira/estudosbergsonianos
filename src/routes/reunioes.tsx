@@ -80,11 +80,13 @@ function Reunioes() {
                   <p className="mt-1 text-[0.9375rem] text-muted-foreground">{reading.note}</p>
                 </div>
                 <span
-                  className={
+                  className={`w-fit rounded-sm px-3 py-1 font-subtitle text-xs font-semibold ${
                     reading.status === "Em leitura"
-                      ? "w-fit rounded-sm bg-primary px-3 py-1 font-subtitle text-xs font-semibold text-primary-foreground"
-                      : "w-fit rounded-sm bg-secondary px-3 py-1 font-subtitle text-xs font-semibold text-secondary-foreground"
-                  }
+                      ? "bg-primary text-primary-foreground"
+                      : reading.status === "Leitura concluída"
+                        ? "bg-success text-success-foreground"
+                        : "bg-secondary text-secondary-foreground"
+                  }`}
                 >
                   {reading.status}
                 </span>

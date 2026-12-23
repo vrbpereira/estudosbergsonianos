@@ -80,7 +80,9 @@
   --color-brand-brown: var(--brand-brown);
   --color-brand-olive: var(--brand-olive);
   --color-brand-light: var(--brand-light);
-  --font-sans: "Agrandir", "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --font-sans: "Agrandir", "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Flatory Serif", "Playfair Display", Georgia, serif;
   --font-subtitle: "Lora", Georgia, serif;
   --font-mono: "Lora", Georgia, serif;
@@ -117,6 +119,8 @@
   --ring: var(--brand-blue);
   --footer: var(--brand-blue);
   --footer-foreground: var(--brand-light);
+  --success: oklch(0.93 0.035 118.3);
+  --success-foreground: oklch(0.39 0.075 118.3);
   --chart-1: var(--brand-blue);
   --chart-2: var(--brand-olive);
   --chart-3: var(--brand-brown);
@@ -156,6 +160,8 @@
   --ring: var(--primary);
   --footer: var(--brand-blue);
   --footer-foreground: var(--brand-light);
+  --success: oklch(0.34 0.05 118.3);
+  --success-foreground: oklch(0.85 0.085 118.3);
   --chart-1: var(--primary);
   --chart-2: var(--brand-olive);
   --chart-3: var(--destructive);
@@ -180,6 +186,7 @@
     background-color: var(--color-background);
     color: var(--color-foreground);
     font-family: var(--font-sans);
+    line-height: 1.65;
     -webkit-font-smoothing: antialiased;
   }
 
