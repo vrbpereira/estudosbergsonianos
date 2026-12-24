@@ -18,7 +18,7 @@ export function Header() {
           className="flex min-w-0 items-center gap-2 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring sm:gap-3"
         >
           <LogoMark className="size-8 shrink-0 sm:size-9" />
-          <span className="max-w-48 font-display text-sm font-extrabold leading-snug tracking-tight sm:max-w-none sm:whitespace-nowrap sm:text-base xl:text-lg">{group.name} ({group.acronym})</span>
+          <span className="max-w-48 font-display text-sm font-extrabold leading-snug tracking-tight sm:max-w-none sm:whitespace-nowrap sm:text-base xl:text-lg">{group.name}</span>
         </Link>
 
         <div className="flex items-center gap-2">
