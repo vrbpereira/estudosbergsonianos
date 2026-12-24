@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { PageHero, SectionHeading } from "@/components/site/PageHero";
-import { extension, startingPoints } from "@/data/site";
+import { useSite } from "@/components/site/useSite";
 
 const description =
   "Divulgação, atividades abertas à comunidade e sugestões de leitura para quem quer começar a ler Henri Bergson com o GIEB.";
@@ -20,26 +20,27 @@ export const Route = createFileRoute("/alem-da-pesquisa")({
 });
 
 function AlemDaPesquisa() {
+  const { extension, startingPoints, ui } = useSite();
   return (
     <>
       <PageHero
-        eyebrow="Além da Pesquisa"
-        title="Além da Pesquisa"
-        lead="Divulgação filosófica, atividades de extensão e portas de entrada para a obra de Bergson."
+        eyebrow={ui.text40}
+        title={ui.text40}
+        lead={ui.text41}
       />
 
       <div className="bg-surface">
         <div className="mx-auto max-w-6xl px-6 py-16">
           <section>
-            <SectionHeading eyebrow="Bergson fora da sala" title={extension.title} />
+            <SectionHeading eyebrow={ui.text42} title={extension.title} />
             <p className="mt-4 max-w-3xl leading-relaxed text-muted-foreground">{extension.description}</p>
           </section>
 
           <section className="mt-20">
-            <SectionHeading eyebrow="Para começar" title="Por onde começar a ler Bergson" />
+            <SectionHeading eyebrow={ui.text43} title={ui.text44} />
             <ol className="mt-8 grid gap-4 md:grid-cols-2">
               {startingPoints.map((book, index) => (
-                <li key={book.title} className="rounded-md border border-border bg-card p-6">
+              <li key={book.title} className="rounded-md border border-border bg-card p-6">
                   <p className="font-mono text-sm font-bold text-primary">
                     {String(index + 1).padStart(2, "0")} · {book.year}
                   </p>

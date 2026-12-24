@@ -3,7 +3,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { LineIcon } from "@/components/site/LineIcon";
 import { PageHero, SectionHeading } from "@/components/site/PageHero";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import { researchLines } from "@/data/site";
+import { useSite } from "@/components/site/useSite";
 
 const description =
   "As linhas de pesquisa do GIEB: intersecções do pensamento de Bergson com ciência, neurociência, educação e estética, e a filosofia contemporânea.";
@@ -23,19 +23,20 @@ export const Route = createFileRoute("/linhas-de-pesquisa")({
 });
 
 function LinhasDePesquisa() {
+  const { researchLines, ui } = useSite();
   return (
     <>
       <PageHero
-        eyebrow="Investigação"
-        title="Linhas de Pesquisa"
-        lead="Conheça os eixos que organizam as leituras, os projetos e as discussões do GIEB."
+        eyebrow={ui.text35}
+        title={ui.text36}
+        lead={ui.text37}
       />
 
       <div className="mx-auto max-w-6xl px-6 py-16">
-        <SectionHeading eyebrow="Eixos de estudo" title="Linhas" aside={`${researchLines.length} linhas`} />
+        <SectionHeading eyebrow={ui.text38} title={ui.text39} aside={`${researchLines.length} ${ui.text11}`} />
         <Accordion type="single" collapsible defaultValue={researchLines[0]?.title ?? ""} className="mt-8 space-y-4">
           {researchLines.map((line) => (
-            <AccordionItem
+              <AccordionItem
               key={line.title}
               value={line.title}
               className="rounded-md border border-border bg-card px-6 data-[state=open]:border-primary/40"
@@ -56,10 +57,10 @@ function LinhasDePesquisa() {
                   <p className="text-base leading-relaxed text-muted-foreground">{line.description}</p>
                   <div className="space-y-6">
                     <div>
-                      <h3 className="font-mono text-xs font-bold tracking-widest text-primary uppercase">Temas</h3>
+                      <h3 className="font-mono text-xs font-bold tracking-widest text-primary uppercase">{ui.text33}</h3>
                       <ul className="mt-3 flex flex-wrap gap-2">
                         {line.topics.map((topic) => (
-                          <li
+              <li
                             key={topic}
                             className="rounded-sm bg-secondary px-3 py-1 text-sm text-secondary-foreground"
                           >
@@ -69,12 +70,10 @@ function LinhasDePesquisa() {
                       </ul>
                     </div>
                     <div>
-                      <h3 className="font-mono text-xs font-bold tracking-widest text-primary uppercase">
-                        Obras de referência
-                      </h3>
+                      <h3 className="font-mono text-xs font-bold tracking-widest text-primary uppercase">{ui.text34}</h3>
                       <ul className="mt-3 space-y-1.5 text-[0.9375rem] text-muted-foreground">
                         {line.works.map((work) => (
-                          <li key={work}>{work}</li>
+              <li key={work}>{work}</li>
                         ))}
                       </ul>
                     </div>

@@ -1,7 +1,9 @@
+import { useSite } from "@/components/site/useSite";
 import { Moon, Sun } from "lucide-react";
 import { useEffect, useState } from "react";
 
 export function ThemeToggle() {
+  const { ui } = useSite();
   const [dark, setDark] = useState(true);
 
   useEffect(() => {
@@ -23,7 +25,7 @@ export function ThemeToggle() {
     <button
       type="button"
       onClick={toggle}
-      aria-label={dark ? "Mudar para tema claro" : "Mudar para tema escuro"}
+      aria-label={dark ? ui.text12 : ui.text13}
       className="inline-flex size-9 items-center justify-center rounded-md text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
     >
       {dark ? <Sun className="size-4" /> : <Moon className="size-4" />}

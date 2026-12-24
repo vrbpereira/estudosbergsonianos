@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { CalendarClock, Clock, Mail, MapPin, Repeat } from "lucide-react";
 
 import { PageHero, SectionHeading } from "@/components/site/PageHero";
-import { coordinators, meeting, readings } from "@/data/site";
+import { useSite } from "@/components/site/useSite";
 
 const description =
   "Agenda dos encontros de leitura do GIEB, percurso de leituras do grupo e como participar das reuniões.";
@@ -22,19 +22,20 @@ export const Route = createFileRoute("/reunioes")({
 });
 
 function Reunioes() {
+  const { coordinators, meeting, readings, ui } = useSite();
   const contact = coordinators[0];
 
   return (
     <>
       <PageHero
-        eyebrow="Encontros"
-        title="Reuniões"
-        lead="Agenda dos encontros do grupo e o percurso de leituras que estamos fazendo juntos."
+        eyebrow={ui.text26}
+        title={ui.text27}
+        lead={ui.text28}
       />
 
       <div className="mx-auto max-w-6xl px-6 py-16">
         <section>
-          <SectionHeading eyebrow="Agenda" title="Reuniões do Grupo" />
+          <SectionHeading eyebrow={ui.text29} title={ui.text30} />
           <div className="mt-8 grid gap-6 rounded-md border border-primary/30 bg-card p-6 md:grid-cols-[auto_minmax(0,1fr)_auto] md:items-center md:gap-8 md:p-8">
             <span className="inline-flex size-16 items-center justify-center rounded-md border border-primary/40 bg-primary/15 text-primary">
               <CalendarClock className="size-7" />
@@ -54,7 +55,7 @@ function Reunioes() {
               </ul>
             </div>
             <div className="border-t border-border pt-5 md:border-t-0 md:border-l md:pt-0 md:pl-8 md:text-right">
-              <p className="font-mono text-xs tracking-widest text-primary uppercase">Dia</p>
+              <p className="font-mono text-xs tracking-widest text-primary uppercase">{ui.text21}</p>
               <p className="mt-1 font-subtitle text-lg font-bold">{meeting.day}</p>
               <p className="mt-1 flex items-center gap-2 font-mono text-lg font-bold text-primary md:justify-end">
                 <Clock className="size-4" />
@@ -65,7 +66,7 @@ function Reunioes() {
         </section>
 
         <section className="mt-20">
-          <SectionHeading eyebrow="Leituras" title="Percurso de Leituras" aside={`${readings.length} obras`} />
+          <SectionHeading eyebrow={ui.text31} title={ui.text32} aside={`${readings.length} ${ui.text10}`} />
           <ol className="mt-8 space-y-4">
             {readings.map((reading, index) => (
               <li
@@ -81,9 +82,9 @@ function Reunioes() {
                 </div>
                 <span
                   className={`w-fit rounded-sm px-3 py-1 font-subtitle text-xs font-semibold ${
-                    reading.status === "Em leitura"
+                    reading.statusId === "current"
                       ? "bg-primary text-primary-foreground"
-                      : reading.status === "Leitura concluída"
+                      : reading.statusId === "completed"
                         ? "bg-success text-success-foreground"
                         : "bg-secondary text-secondary-foreground"
                   }`}
@@ -97,19 +98,14 @@ function Reunioes() {
 
         {contact ? (
           <section className="mt-20 rounded-md border border-border bg-surface p-8">
-            <p className="eyebrow text-xs!">Participe</p>
-            <h2 className="mt-2 text-2xl font-bold">Como participar</h2>
-            <p className="mt-3 max-w-2xl leading-relaxed text-muted-foreground">
-              As reuniões são abertas a estudantes e pesquisadores de qualquer área. Para receber o texto do próximo
-              encontro e o endereço da sala, escreva para a coordenação.
-            </p>
+            <p className="eyebrow text-xs!">{ui.text22}</p>
+            <h2 className="mt-2 text-2xl font-bold">{ui.text23}</h2>
+            <p className="mt-3 max-w-2xl leading-relaxed text-muted-foreground">{ui.text24}</p>
             <a
               href={`mailto:${contact.email}`}
               className="mt-6 inline-flex items-center gap-2 rounded-md bg-primary px-6 py-3 font-subtitle text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
             >
-              <Mail className="size-4" />
-              Escrever para a coordenação
-            </a>
+              <Mail className="size-4" />{ui.text25}</a>
           </section>
         ) : null}
       </div>

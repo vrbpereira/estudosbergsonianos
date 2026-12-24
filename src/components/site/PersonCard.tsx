@@ -1,3 +1,4 @@
+import { useSite } from "@/components/site/useSite";
 import { BookOpen, ExternalLink, Mail } from "lucide-react";
 
 import type { Person } from "@/data/site";
@@ -14,6 +15,7 @@ function initials(name: string) {
 }
 
 export function PersonCard({ person }: { person: Person }) {
+  const { ui } = useSite();
   return (
     <article className="flex flex-col rounded-md border border-border bg-card p-6">
       <div className="grid grid-cols-[auto_minmax(0,1fr)] items-center gap-4">
@@ -48,9 +50,7 @@ export function PersonCard({ person }: { person: Person }) {
           {person.lattes ? (
             <li className="flex items-start gap-2.5">
               <ExternalLink className="mt-1 size-4 shrink-0 text-primary" />
-              <a href={person.lattes} target="_blank" rel="noreferrer" className="hover:text-foreground hover:underline">
-                Currículo Lattes
-              </a>
+              <a href={person.lattes} target="_blank" rel="noreferrer" className="hover:text-foreground hover:underline">{ui.text47}</a>
             </li>
           ) : null}
         </ul>

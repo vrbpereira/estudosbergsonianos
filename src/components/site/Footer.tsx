@@ -1,13 +1,14 @@
-import { Mail, MapPin, Users } from "lucide-react";
+import { Instagram, Mail, MapPin, Users } from "lucide-react";
 
-import { coordinators, group } from "@/data/site";
+import { useSite } from "@/components/site/useSite";
 
 export function Footer() {
+  const { coordinators, group, ui, social } = useSite();
   return (
     <footer className="footer-glow text-footer-foreground">
       <div className="mx-auto grid max-w-6xl gap-12 px-6 py-16 md:grid-cols-2 md:gap-16">
         <div>
-          <h2 className="text-xl font-bold">Entre em contato com a coordenação:</h2>
+          <h2 className="text-xl font-bold">{ui.text45}</h2>
           <ul className="mt-6 space-y-4">
             {coordinators.map((person) => (
               <li key={person.email}>
@@ -29,18 +30,19 @@ export function Footer() {
         </div>
 
         <div className="flex flex-col">
-          <h2 className="text-xl font-bold">Redes & Informações</h2>
+          <h2 className="text-xl font-bold">{ui.text46}</h2>
           <p className="mt-6 flex items-start gap-2.5 font-medium">
             <MapPin className="mt-0.5 size-4 shrink-0" />
             <span>{group.location}</span>
           </p>
+          <p className="mt-5 flex items-center gap-2.5"><Instagram className="size-4 shrink-0" /><span>Instagram {social.instagram}</span></p>
           <div className="mt-10 border-t border-footer-foreground/30 pt-8 md:mt-auto">
             <p className="flex items-center gap-2.5 text-sm font-semibold">
               <Users className="size-4" />
               {group.name}
             </p>
             <p className="mt-4 text-sm text-footer-foreground/85">
-              Desde {group.since} — {group.acronym}. Todos os direitos reservados.
+              {ui.text14} {group.since} — {group.acronym}. {ui.text15}
             </p>
           </div>
         </div>
