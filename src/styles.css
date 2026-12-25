@@ -221,7 +221,3 @@
   opacity: 0.8;
   mix-blend-mode: multiply;
 }
-.dark .home-watercolor {
-  opacity: 0.28;
-  mix-blend-mode: soft-light;
-}

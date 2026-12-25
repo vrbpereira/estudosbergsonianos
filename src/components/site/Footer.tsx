@@ -31,12 +31,12 @@ export function Footer() {
 
         <div className="flex flex-col">
           <h2 className="text-xl font-bold">{ui.text46}</h2>
-          <p className="mt-6 flex items-start gap-2.5 font-medium">
+          <p className="mt-6 flex items-start gap-2.5 font-display font-medium">
             <MapPin className="mt-0.5 size-4 shrink-0" />
             <span>{group.location}</span>
           </p>
-          <p className="mt-5 flex items-center gap-2.5"><Instagram className="size-4 shrink-0" /><span>Instagram {social.instagram}</span></p>
-          <div className="mt-10 border-t border-footer-foreground/30 pt-8 md:mt-auto">
+          <p className="mt-5 flex items-center gap-2.5"><Instagram className="size-4 shrink-0" /><span>{social.instagram}</span></p>
+          <div className="mt-10 border-t border-footer-foreground/30 pt-8">
             <p className="flex items-center gap-2.5 text-sm font-semibold">
               <Users className="size-4" />
               {group.name}

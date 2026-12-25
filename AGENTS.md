@@ -32,4 +32,4 @@ use the editor.
 ## Project rules
 
 - All editable site copy (people, research lines, meetings, contacts, nav) lives in `src/data/site.ts`; pages and components read from it and hold no content of their own. Why: the group updates content often and must find it in one place.
-- Keep localized copy and translation dictionaries in `src/data/site.ts`; use the shared localization helpers and the root `lang` search parameter, retained across links. Why: one editable source and shareable, server-rendered language selection.
+- The site is Portuguese-only; shared pages read content through `useSite` from `src/data/site.ts`, without language search parameters or translation dictionaries. Why: the group requested a single-language site.

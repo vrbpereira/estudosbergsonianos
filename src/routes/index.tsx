@@ -1,7 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 
-import watercolor from "@/assets/aquarela-gieb.png.asset.json";
+import watercolor from "@/assets/aquarela-diurna-gieb.png.asset.json";
+import { AnvilMark, HatMark } from "@/components/site/LogoMark";
 import { LineIcon } from "@/components/site/LineIcon";
 import { useSite } from "@/components/site/useSite";
 
@@ -22,12 +23,26 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
+const motifs = [
+  { Mark: HatMark, position: "left-[4%] top-[8%] w-16 -rotate-12" },
+  { Mark: AnvilMark, position: "left-[28%] top-[4%] w-12 rotate-6" },
+  { Mark: HatMark, position: "right-[30%] top-[9%] w-12 -rotate-6" },
+  { Mark: AnvilMark, position: "right-[5%] top-[12%] w-24 rotate-12" },
+  { Mark: AnvilMark, position: "left-[5%] top-[48%] w-20 rotate-6" },
+  { Mark: HatMark, position: "right-[4%] top-[50%] w-20 -rotate-12" },
+  { Mark: HatMark, position: "left-[7%] bottom-[8%] w-16 rotate-12" },
+  { Mark: AnvilMark, position: "right-[9%] bottom-[6%] w-14 -rotate-6" },
+];
+
 function Index() {
   const { group, researchLines, ui } = useSite();
   return (
     <div className="relative isolate overflow-hidden">
-      <img src={watercolor.url} alt="" width={1024} height={768} fetchPriority="high" className="home-watercolor pointer-events-none absolute inset-0 -z-10 size-full object-cover" />
+      <img src={watercolor.url} alt="" width={1024} height={768} fetchPriority="high" data-testid="aquarela-diurna" className="home-watercolor dark:hidden pointer-events-none absolute inset-0 -z-10 size-full object-cover" />
       <section className="relative overflow-hidden">
+        <div data-testid="motivos-noturnos" aria-hidden="true" className="pointer-events-none absolute inset-0 hidden text-foreground/8 dark:block">
+          {motifs.map(({ Mark, position }) => <Mark key={position} className={`absolute h-auto ${position}`} />)}
+        </div>
         <div className="relative mx-auto max-w-3xl px-6 py-20 text-center md:py-28">
           <p className="eyebrow">{group.name}</p>
           <h1 className="mt-5 text-6xl font-extrabold md:text-7xl">{group.acronym}</h1>
