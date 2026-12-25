@@ -66,7 +66,7 @@ export const researchLines: ResearchLine[] = [
   },
   {
     icon: "science",
-    title: "Intersecção com ciência",
+    title: "Intersecção com Ciência",
     summary: "A definir",
     description: "A definir",
     topics: ["Tempo da física e duração", "Vida, evolução e impulso vital", "Mecanicismo e finalismo"],
@@ -79,7 +79,7 @@ export const researchLines: ResearchLine[] = [
   },
   {
     icon: "neuro",
-    title: "Intersecção com neurociência",
+    title: "Intersecção com Neurociência",
     summary: "A definir",
     description: "A definir",
     topics: ["Memória-hábito e lembrança pura", "Cérebro, ação e percepção", "Atenção e reconhecimento"],
@@ -91,7 +91,7 @@ export const researchLines: ResearchLine[] = [
   },
   {
     icon: "education",
-    title: "Intersecção com educação",
+    title: "Intersecção com Educação",
     summary: "A definir",
     description: "A definir",
     topics: ["Esforço intelectual e atenção", "Criação e formação"],
@@ -99,7 +99,7 @@ export const researchLines: ResearchLine[] = [
   },
   {
     icon: "aesthetics",
-    title: "Intersecção com estética",
+    title: "Intersecção com Estética",
     summary: "A definir",
     description: "A definir",
     topics: ["Preencher temas"],
