@@ -57,6 +57,14 @@ export type ResearchLine = {
 
 export const researchLines: ResearchLine[] = [
   {
+    icon: "contemporary",
+    title: "Filosofia contemporânea",
+    summary: "A definir",
+    description: "A definir",
+    topics: ["Bergson e a fenomenologia", "A leitura de Deleuze", "Bergsonismos de hoje"],
+    works: ["O Pensamento e o Movente (1934)", "Gilles Deleuze, Bergsonismo (1966)"],
+  },
+  {
     icon: "science",
     title: "Intersecção com ciência",
     summary: "A definir",
@@ -101,14 +109,6 @@ export const researchLines: ResearchLine[] = [
       "Ensaio sobre os dados imediatos da consciência (1889)",
       "Outras",
     ],
-  },
-  {
-    icon: "contemporary",
-    title: "Filosofia contemporânea",
-    summary: "A definir",
-    description: "A definir",
-    topics: ["Bergson e a fenomenologia", "A leitura de Deleuze", "Bergsonismos de hoje"],
-    works: ["O Pensamento e o Movente (1934)", "Gilles Deleuze, Bergsonismo (1966)"],
   },
 ];
 
