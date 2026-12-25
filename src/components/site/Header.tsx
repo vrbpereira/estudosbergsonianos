@@ -13,9 +13,9 @@ export function Header() {
     <header className="sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur-md">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 py-5">
-          <Link to="/" onClick={() => setOpen(false)} className="flex min-w-0 flex-1 items-center gap-3 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring">
+          <Link to="/" onClick={() => setOpen(false)} className="flex min-w-0 basis-full items-center gap-3 sm:flex-1 sm:basis-auto rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring">
             <LogoMark className="size-9 shrink-0 sm:size-11" />
-            <span className="font-display text-base font-bold leading-snug sm:text-xl lg:text-[1.375rem]">{group.name}</span>
+            <span className="min-w-0 break-words font-display text-base font-bold leading-snug sm:text-xl lg:text-[1.375rem]">{group.name}</span>
           </Link>
           <div className="ml-auto flex shrink-0 items-center gap-2">
             <LanguageSelect />

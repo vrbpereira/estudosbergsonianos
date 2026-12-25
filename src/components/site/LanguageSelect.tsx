@@ -6,7 +6,7 @@ import { useSite } from "./useSite";
 
 export function LanguageSelect() {
   const { language, ui } = useSite();
-  const navigate = useNavigate({ from: "__root__" });
+  const navigate = useNavigate({ from: "/" });
   return (
     <Select value={language} onValueChange={(lang) => void navigate({ search: (previous) => ({ ...previous, lang }) })}>
       <SelectTrigger aria-label={ui.language} className="w-24 gap-2 border-border bg-background shadow-none">

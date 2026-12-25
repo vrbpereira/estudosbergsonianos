@@ -5,7 +5,7 @@
 - [x] Guia escrito (passo a passo) para criar um site como este, entregue como documento
 - [x] Atualizar coordenação, membros, universidade, sala e leituras com os dados fornecidos
 - [ ] Substituir a descrição padrão dos membros (aguarda as descrições reais)
-- [ ] Confirmar dia, horário e frequência das reuniões (ainda são exemplos)
-- [ ] Aplicar aquarela e reorganizar o cabeçalho
-- [ ] Disponibilizar cinco idiomas e conferir a navegação
-- [ ] Exibir Instagram provisório no rodapé e “A definir” nas linhas
+- [ ] Confirmar frequência quinzenal das reuniões (dia e horário já informados)
+- [x] Aplicar aquarela e reorganizar o cabeçalho
+- [x] Disponibilizar cinco idiomas e conferir a navegação
+- [x] Exibir Instagram provisório no rodapé e “A definir” nas linhas
