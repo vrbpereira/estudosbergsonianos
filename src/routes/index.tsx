@@ -46,7 +46,7 @@ function Index() {
         <div className="relative mx-auto max-w-3xl px-6 py-20 text-center md:py-28">
           <p className="eyebrow">{group.name}</p>
           <h1 className="mt-5 text-6xl font-extrabold md:text-7xl">{group.acronym}</h1>
-          <p className="mt-7 text-lg leading-relaxed text-pretty text-muted-foreground md:text-xl md:leading-[1.65]">
+          <p className="mt-7 text-lg leading-relaxed text-pretty text-foreground dark:text-muted-foreground md:text-xl md:leading-[1.65]">
             {group.intro}
           </p>
           <div className="mt-10 flex flex-wrap justify-center gap-3">
