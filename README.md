@@ -1,14 +1,16 @@
-# Welcome to your Lovable project
+# Bergson Thoughts In Motion
+
+Gostaria de um guia para criar um site semelhante a este, mas para o Grupo Interdisciplinar de Estudos Bergsonianos. Somos um grupo recente então não haveria uma parte de publicações e no lugar de laboratório seriam as linhas de pesquisa.
 
 This project was built with [Lovable](https://lovable.dev).
 
 ## Build with Lovable
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/a32f45c7-debd-4b97-98ec-67f96afe10b5).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
 ## Development
 
@@ -20,10 +22,3 @@ cd <repository-name>
 npm i
 npm run dev
 ```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
