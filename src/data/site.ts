@@ -6,7 +6,7 @@ export const group = {
   tagline: "Grupo de pesquisa em filosofia",
   intro:
     "Somos um grupo de pesquisa recém-formado, dedicado à leitura e à discussão da obra de Henri Bergson e de seus desdobramentos contemporâneos. Reunimos pesquisadoras e pesquisadores de diferentes áreas em torno de questões como a duração, a memória, a vida e a criação. Nossas linhas de pesquisa investigam as intersecções do pensamento bergsoniano com a ciência, a neurociência, a educação e a estética, além de seus desdobramentos na filosofia contemporânea.",
-  location: "Universidade Federal do ABC, São Bernardo do Campo - SP",
+  location: "Universidade Federal do ABC, São Bernardo do Campo",
   since: "2025",
 };
 
