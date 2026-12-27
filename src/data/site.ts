@@ -172,10 +172,7 @@ export const navItems = [
   { to: "/alem-da-pesquisa", label: "Além da Pesquisa" },
 ] as const;
 
-export const social = {
-  instagram: "@estudosbergsonianos.ufabc",
-  instagramUrl: "https://www.instagram.com/estudosbergsonianos.ufabc/",
-};
+export const social = { instagram: "@adefinir" };
 
 export const ui = {
   "text2": "Conheça as linhas de pesquisa",

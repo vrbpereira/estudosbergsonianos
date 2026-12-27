@@ -35,7 +35,7 @@ export function Footer() {
             <MapPin className="mt-0.5 size-4 shrink-0" />
             <span>{group.location}</span>
           </p>
-          <a href={social.instagramUrl} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex w-fit items-center gap-2.5 rounded-sm hover:underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-footer-foreground"><Instagram aria-hidden="true" className="size-4 shrink-0" /><span>{social.instagram}</span></a>
+          <p className="mt-5 flex items-center gap-2.5"><Instagram aria-hidden="true" className="size-4 shrink-0" /><span>{social.instagram}</span></p>
           <div className="mt-10 border-t border-footer-foreground/30 pt-8">
             <p className="flex items-center gap-2.5 text-sm font-semibold">
               <Users className="size-4" />
