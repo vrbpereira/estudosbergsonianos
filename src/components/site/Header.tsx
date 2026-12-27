@@ -23,10 +23,10 @@ export function Header() {
             </button>
           </div>
         </div>
-        <nav aria-label={ui.navigation} className="hidden flex-wrap items-center gap-x-8 gap-y-1 border-t border-border py-2 md:flex">
+        <nav aria-label={ui.navigation} className="hidden flex-wrap items-center justify-end gap-x-8 gap-y-1 border-t border-border py-2 md:flex">
           {navItems.map((item) => <Link key={item.to} to={item.to} activeOptions={{ exact: true }} className="border-b-2 border-transparent py-2 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground" activeProps={{ className: "border-primary! text-primary!" }}>{item.label}</Link>)}
         </nav>
-        {open ? <nav id="menu-movel" aria-label={ui.mobileNavigation} className="border-t border-border py-3 md:hidden"><ul>{navItems.map((item) => <li key={item.to}><Link to={item.to} activeOptions={{ exact: true }} onClick={() => setOpen(false)} className="block rounded-sm px-2 py-3 text-base font-medium text-muted-foreground" activeProps={{ className: "text-primary!" }}>{item.label}</Link></li>)}</ul></nav> : null}
+        {open ? <nav id="menu-movel" aria-label={ui.mobileNavigation} className="border-t border-border py-3 text-right md:hidden"><ul>{navItems.map((item) => <li key={item.to}><Link to={item.to} activeOptions={{ exact: true }} onClick={() => setOpen(false)} className="block rounded-sm px-2 py-3 text-base font-medium text-muted-foreground" activeProps={{ className: "text-primary!" }}>{item.label}</Link></li>)}</ul></nav> : null}
       </div>
     </header>
   );
