@@ -8,6 +8,6 @@
 - [ ] Confirmar frequência quinzenal das reuniões (dia e horário já informados)
 - [x] Aplicar aquarela e reorganizar o cabeçalho
 - [x] Manter apenas português, sem seletor de idiomas
-- [x] Exibir Instagram provisório no rodapé e “A definir” nas linhas
+- [x] Exibir Instagram @estudosbergsonianos.ufabc clicável no rodapé e “A definir” nas linhas
 
 - [x] Ajustar fundos diurno e noturno, formações, leituras e rodapé
