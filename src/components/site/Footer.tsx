@@ -31,7 +31,7 @@ export function Footer() {
 
         <div className="flex flex-col">
           <h2 className="text-xl font-bold">{ui.text46}</h2>
-          <p className="mt-6 flex items-start gap-2.5 font-display font-medium">
+          <p className="mt-6 flex items-start gap-2.5 font-display text-sm font-medium">
             <MapPin className="mt-0.5 size-4 shrink-0" />
             <span>{group.location}</span>
           </p>
