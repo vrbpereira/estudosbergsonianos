@@ -84,8 +84,8 @@
   --color-success-foreground: var(--success-foreground);
   --font-sans: "Agrandir", "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Flatory Serif", "Merriweather", Georgia, serif;
-  --font-subtitle: "Lora", Georgia, serif;
-  --font-mono: "Lora", Georgia, serif;
+  --font-subtitle: "Agrandir", "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Agrandir", "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
   --shadow-glow: 0 0 0 2px color-mix(in oklab, var(--primary) 55%, transparent),
     0 0 24px -2px color-mix(in oklab, var(--primary) 60%, transparent);
 }
@@ -186,6 +186,7 @@
     background-color: var(--color-background);
     color: var(--color-foreground);
     font-family: var(--font-sans);
+    font-size: 1.0625rem;
     line-height: 1.65;
     -webkit-font-smoothing: antialiased;
   }
@@ -195,7 +196,7 @@
   h3,
   h4 {
     font-family: var(--font-display);
-    letter-spacing: -0.01em;
+    letter-spacing: normal;
   }
 
   nav,
@@ -208,7 +209,7 @@
   font-family: var(--font-subtitle);
   font-size: 0.8125rem;
   font-weight: 700;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--primary);
 }
