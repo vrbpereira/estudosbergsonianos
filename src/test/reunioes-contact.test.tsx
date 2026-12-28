@@ -21,7 +21,7 @@ describe("Página de reuniões", () => {
     const section = heading.closest("section");
     if (!section) throw new Error("seção Como participar não encontrada");
 
-    const link = within(section).getByRole("link", { name: /Escrever para a coordenação/i });
+    const link = within(section).getByRole("link", { name: /Escrever para o grupo/i });
     expect(link).toHaveAttribute("href", "mailto:estudosbergsonianos.ufabc@gmail.com");
     expect(within(section).queryByText(/marine\.pereira@ufabc\.edu\.br/i)).not.toBeInTheDocument();
   });

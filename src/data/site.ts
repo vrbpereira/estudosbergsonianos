@@ -202,7 +202,7 @@ export const ui = {
   "text22": "Participe",
   "text23": "Como participar",
   "text24": "As reuniões são abertas a estudantes e pesquisadores de qualquer área. Para receber o texto do próximo encontro e o endereço da sala, escreva para nós.",
-  "text25": "Escrever para a coordenação",
+  "text25": "Escrever para o grupo",
   "text26": "Encontros",
   "text27": "Reuniões",
   "text28": "Agenda dos encontros do grupo e o percurso de leituras que estamos fazendo juntos.",
