@@ -22,8 +22,7 @@ export const Route = createFileRoute("/reunioes")({
 });
 
 function Reunioes() {
-  const { coordinators, meeting, readings, ui } = useSite();
-  const contact = coordinators[0];
+  const { contact, meeting, readings, ui } = useSite();
 
   return (
     <>
@@ -96,18 +95,16 @@ function Reunioes() {
           </ol>
         </section>
 
-        {contact ? (
-          <section className="mt-20 rounded-md border border-border bg-surface p-8">
-            <p className="eyebrow text-xs!">{ui.text22}</p>
-            <h2 className="mt-2 text-2xl font-bold">{ui.text23}</h2>
-            <p className="mt-3 max-w-2xl leading-relaxed text-muted-foreground">{ui.text24}</p>
-            <a
-              href={`mailto:${contact.email}`}
-              className="mt-6 inline-flex items-center gap-2 rounded-md bg-primary px-6 py-3 font-subtitle text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
-            >
-              <Mail className="size-4" />{ui.text25}</a>
-          </section>
-        ) : null}
+        <section className="mt-20 rounded-md border border-border bg-surface p-8">
+          <p className="eyebrow text-xs!">{ui.text22}</p>
+          <h2 className="mt-2 text-2xl font-bold">{ui.text23}</h2>
+          <p className="mt-3 max-w-2xl leading-relaxed text-muted-foreground">{ui.text24}</p>
+          <a
+            href={`mailto:${contact.email}`}
+            className="mt-6 inline-flex items-center gap-2 rounded-md bg-primary px-6 py-3 font-subtitle text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+          >
+            <Mail className="size-4" />{ui.text25}</a>
+        </section>
       </div>
     </>
   );
