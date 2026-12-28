@@ -11,9 +11,8 @@ describe("Página de reuniões", () => {
       routeTree,
       history: createMemoryHistory({ initialEntries: ["/reunioes"] }),
       context: { queryClient: new QueryClient() },
-      defaultPreload: "none",
+      defaultPreload: false,
     });
-    router.update({ path: "/reunioes" });
     await router.load();
 
     render(<RouterProvider router={router} />);
