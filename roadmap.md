@@ -13,3 +13,4 @@
 - [x] Ajustar fundos diurno e noturno, formações, leituras e rodapé
 - [x] Caixa de contato no rodapé apontando para estudosbergsonianos.ufabc@gmail.com
 - [x] E-mail do grupo na seção "Como participar" das Reuniões
+- [x] Retirar a seção "Participe / Como participar" da página de Reuniões

@@ -1,12 +1,12 @@
 import { QueryClient } from "@tanstack/react-query";
 import { RouterProvider, createMemoryHistory, createRouter } from "@tanstack/react-router";
-import { render, screen, within } from "@testing-library/react";
+import { render, screen } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 
 import { routeTree } from "@/routeTree.gen";
 
 describe("Página de reuniões", () => {
-  it("usa o e-mail do grupo para participar", async () => {
+  it("não mostra a seção Como participar", async () => {
     const router = createRouter({
       routeTree,
       history: createMemoryHistory({ initialEntries: ["/reunioes"] }),
@@ -17,12 +17,8 @@ describe("Página de reuniões", () => {
 
     render(<RouterProvider router={router} />);
 
-    const heading = await screen.findByRole("heading", { name: /Como participar/i });
-    const section = heading.closest("section");
-    if (!section) throw new Error("seção Como participar não encontrada");
-
-    const link = within(section).getByRole("link", { name: /Escrever para o grupo/i });
-    expect(link).toHaveAttribute("href", "mailto:estudosbergsonianos.ufabc@gmail.com");
-    expect(within(section).queryByText(/marine\.pereira@ufabc\.edu\.br/i)).not.toBeInTheDocument();
+    expect(await screen.findByRole("heading", { name: /Percurso de Leituras/i })).toBeInTheDocument();
+    expect(screen.queryByRole("heading", { name: /Como participar/i })).not.toBeInTheDocument();
+    expect(screen.queryByRole("link", { name: /Escrever para o grupo/i })).not.toBeInTheDocument();
   });
 });
