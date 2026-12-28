@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 
 import watercolor from "@/assets/aquarela-diurna-gieb.png.asset.json";
+import { ContactBox } from "@/components/site/ContactBox";
 import { AnvilMark, HatMark } from "@/components/site/LogoMark";
 import { LineIcon } from "@/components/site/LineIcon";
 import { useSite } from "@/components/site/useSite";
@@ -83,6 +84,8 @@ function Index() {
           </ul>
         </div>
       </section>
+
+      <ContactBox />
     </div>
   );
 }

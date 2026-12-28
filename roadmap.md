@@ -11,3 +11,4 @@
 - [x] Exibir Instagram provisório @adefinir no rodapé e “A definir” nas linhas
 
 - [x] Ajustar fundos diurno e noturno, formações, leituras e rodapé
+- [x] Caixa de contato na Home apontando para estudosbergsonianos.ufabc@gmail.com

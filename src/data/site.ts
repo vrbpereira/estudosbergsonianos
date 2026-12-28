@@ -174,6 +174,10 @@ export const navItems = [
 
 export const social = { instagram: "@adefinir" };
 
+export const contact = {
+  email: "estudosbergsonianos.ufabc@gmail.com",
+};
+
 export const ui = {
   "text2": "Conheça as linhas de pesquisa",
   "text3": "Participe das reuniões",
@@ -221,6 +225,10 @@ export const ui = {
   "text45": "Entre em contato com a coordenação:",
   "text46": "Redes & Informações",
   "text47": "Currículo Lattes",
+  "text48": "Contato",
+  "text49": "Escreva para o grupo",
+  "text50": "Para dúvidas sobre as reuniões, as linhas de pesquisa ou a participação no grupo, escreva para o nosso e-mail.",
+  "text51": "Enviar e-mail",
   language: "Idioma do site",
   navigation: "Principal",
   mobileNavigation: "Principal (móvel)",
