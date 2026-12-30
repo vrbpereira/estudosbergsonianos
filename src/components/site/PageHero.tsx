@@ -15,14 +15,14 @@ export function SectionHeading({
   title,
   aside,
 }: {
-  eyebrow: string;
+  eyebrow?: string;
   title: string;
   aside?: string;
 }) {
   return (
     <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-2">
       <div>
-        <p className="eyebrow text-xs!">{eyebrow}</p>
+        {eyebrow ? <p className="eyebrow text-xs!">{eyebrow}</p> : null}
         <h2 className="mt-2 text-3xl font-bold">{title}</h2>
       </div>
       {aside ? <p className="pb-1 text-sm text-muted-foreground">{aside}</p> : null}

@@ -28,7 +28,6 @@ function Pesquisadores() {
       <h1 className="sr-only">{ui.text16}</h1>
       <section>
         <SectionHeading
-          eyebrow={ui.text17}
           title={ui.text18}
           aside={`${coordinators.length} ${coordinators.length === 1 ? ui.text6 : ui.text7}`}
         />
@@ -41,7 +40,6 @@ function Pesquisadores() {
 
       <section className="mt-20">
         <SectionHeading
-          eyebrow={ui.text19}
           title={ui.text20}
           aside={`${members.length} ${members.length === 1 ? ui.text8 : ui.text9}`}
         />
