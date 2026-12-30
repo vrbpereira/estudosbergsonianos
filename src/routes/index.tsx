@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 
-import watercolor from "@/assets/aquarela-diurna-gieb.png.asset.json";
+import watercolorUrl from "@/assets/aquarela-diurna-gieb.png";
 import { AnvilMark, HatMark } from "@/components/site/LogoMark";
 import { LineIcon } from "@/components/site/LineIcon";
 import { useSite } from "@/components/site/useSite";
@@ -38,7 +38,7 @@ function Index() {
   const { group, researchLines, ui } = useSite();
   return (
     <div className="relative isolate overflow-hidden">
-      <img src={watercolor.url} alt="" width={1024} height={768} fetchPriority="high" data-testid="aquarela-diurna" className="home-watercolor dark:hidden pointer-events-none absolute inset-0 -z-10 size-full object-cover" />
+      <img src={watercolorUrl} alt="" width={1600} height={734} fetchPriority="high" data-testid="aquarela-diurna" className="home-watercolor dark:hidden pointer-events-none absolute inset-0 -z-10 size-full object-cover" />
       <section className="relative overflow-hidden">
         <div data-testid="motivos-noturnos" aria-hidden="true" className="pointer-events-none absolute inset-0 hidden text-foreground/8 dark:block">
           {motifs.map(({ Mark, position }) => <Mark key={position} className={`absolute h-auto ${position}`} />)}

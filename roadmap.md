@@ -14,3 +14,4 @@
 - [x] Caixa de contato no rodapé apontando para estudosbergsonianos.ufabc@gmail.com
 - [x] E-mail do grupo na seção "Como participar" das Reuniões
 - [x] Retirar a seção "Participe / Como participar" da página de Reuniões
+- [x] Imagem de aquarela da Home como arquivo PNG no código
