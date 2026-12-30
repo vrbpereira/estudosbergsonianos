@@ -7,7 +7,7 @@
 - [ ] Substituir a descrição padrão dos membros (aguarda as descrições reais)
 - [ ] Confirmar frequência quinzenal das reuniões (dia e horário já informados)
 - [x] Aplicar aquarela e reorganizar o cabeçalho
-- [x] Manter apenas português, sem seletor de idiomas
+- [x] Seletor de idiomas: português (BR), inglês, francês, italiano e espanhol
 - [x] Exibir Instagram provisório @adefinir no rodapé e “A definir” nas linhas
 
 - [x] Ajustar fundos diurno e noturno, formações, leituras e rodapé

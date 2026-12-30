@@ -6,9 +6,12 @@ import {
   useRouter,
   HeadContent,
   Scripts,
+  retainSearchParams,
   type ErrorComponentProps,
 } from "@tanstack/react-router";
+import { z } from "zod";
 import { useSite } from "@/components/site/useSite";
+import { normalizeLanguage } from "@/components/site/localization";
 import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
@@ -79,6 +82,8 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
 }
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
+  validateSearch: z.object({ lang: z.string().optional() }),
+  search: { middlewares: [retainSearchParams(["lang"])] },
   head: () => ({
     // Replace these placeholders with the app's name and description when first building the app.
     // Each content route, / included, must still set its own head(). Never add og:image or
@@ -115,8 +120,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 });
 
 function RootShell({ children }: { children: ReactNode }) {
+  const { lang } = Route.useSearch();
   return (
-    <html lang="pt-BR" className="dark" suppressHydrationWarning>
+    <html lang={normalizeLanguage(lang)} className="dark" suppressHydrationWarning>
       <head>
         <script
           dangerouslySetInnerHTML={{
