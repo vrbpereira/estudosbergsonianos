@@ -196,6 +196,7 @@ export const ui = {
   "text51": "Enviar e-mail",
   emailPerson: "Enviar e-mail para",
   emailPending: "E-mail não informado para",
+  lattesPending: "Currículo Lattes não informado para",
   navigation: "Principal",
   mobileNavigation: "Principal (móvel)",
   openMenu: "Abrir menu",

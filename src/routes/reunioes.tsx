@@ -34,7 +34,7 @@ function Reunioes() {
       <div className="mx-auto max-w-6xl px-6 py-16">
         <section>
           <SectionHeading eyebrow={ui.text29} title={ui.text30} />
-          <div className="mt-8 grid gap-6 py-6 md:grid-cols-[auto_minmax(0,1fr)_auto] md:items-center md:gap-8">
+          <div className="mt-8 grid gap-6 rounded-md border border-border bg-card p-6 md:grid-cols-[auto_minmax(0,1fr)_auto] md:items-center md:gap-8">
             <span className="inline-flex size-16 items-center justify-center text-primary">
               <CalendarClock className="size-7" />
             </span>
