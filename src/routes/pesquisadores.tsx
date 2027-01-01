@@ -29,9 +29,8 @@ function Pesquisadores() {
       <section>
         <SectionHeading
           title={ui.text18}
-          aside={`${coordinators.length} ${coordinators.length === 1 ? ui.text6 : ui.text7}`}
         />
-        <div className="mt-8 grid gap-6">
+        <div className="mt-8 divide-y divide-border">
           {coordinators.map((person) => (
               <PersonCard key={person.name} person={person} />
           ))}
@@ -41,9 +40,8 @@ function Pesquisadores() {
       <section className="mt-20">
         <SectionHeading
           title={ui.text20}
-          aside={`${members.length} ${members.length === 1 ? ui.text8 : ui.text9}`}
         />
-        <div className="mt-8 grid gap-6">
+        <div className="mt-8 divide-y divide-border">
           {members.map((person) => (
               <PersonCard key={person.name} person={person} />
           ))}

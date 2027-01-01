@@ -32,5 +32,5 @@ use the editor.
 ## Project rules
 
 - All editable site copy (people, research lines, meetings, contacts, nav) lives in `src/data/site.ts`; pages and components read from it and hold no content of their own. Why: the group updates content often and must find it in one place.
-- The site supports Portuguese (BR), English, French, Italian and Spanish; shared pages read content through `useSite`, the selected language lives in the `lang` search parameter, and translations live in `src/data/site.ts`. Why: the group wants visitors to choose the site language.
+- The site currently uses Portuguese (BR) only; shared pages read the central content through `useSite`, without language search state. Why: the group temporarily removed the other languages.
 - The Home background artwork is served from a real image file in `src/assets/` imported directly by the route, not from a CDN asset pointer. Why: the group wants the image itself present in the repository code.

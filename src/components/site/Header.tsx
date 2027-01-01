@@ -3,7 +3,6 @@ import { Menu, X } from "lucide-react";
 import { useState } from "react";
 import { LogoMark } from "./LogoMark";
 import { ThemeToggle } from "./ThemeToggle";
-import { LanguageSelect } from "./LanguageSelect";
 import { useSite } from "./useSite";
 
 export function Header() {
@@ -18,7 +17,6 @@ export function Header() {
             <span className="min-w-0 break-words font-display text-base font-bold leading-snug sm:text-xl lg:text-[1.375rem]">{group.name}</span>
           </Link>
           <div className="ml-auto flex shrink-0 items-center gap-2">
-            <LanguageSelect />
             <ThemeToggle />
             <button type="button" onClick={() => setOpen((value) => !value)} aria-expanded={open} aria-controls="menu-movel" aria-label={open ? ui.closeMenu : ui.openMenu} className="inline-flex size-9 items-center justify-center rounded-md text-foreground hover:bg-secondary md:hidden">
               {open ? <X className="size-5" /> : <Menu className="size-5" />}

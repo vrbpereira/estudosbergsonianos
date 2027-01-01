@@ -2,7 +2,6 @@ import { createFileRoute } from "@tanstack/react-router";
 
 import { LineIcon } from "@/components/site/LineIcon";
 import { PageHero, SectionHeading } from "@/components/site/PageHero";
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { useSite } from "@/components/site/useSite";
 
 const description =
@@ -34,55 +33,36 @@ function LinhasDePesquisa() {
 
       <div className="mx-auto max-w-6xl px-6 py-16">
         <SectionHeading eyebrow={ui.text38} title={ui.text39} aside={`${researchLines.length} ${ui.text11}`} />
-        <Accordion type="single" collapsible defaultValue={researchLines[0]?.title ?? ""} className="mt-8 space-y-4">
+        <div className="mt-8 divide-y divide-border">
           {researchLines.map((line) => (
-              <AccordionItem
-              key={line.title}
-              value={line.title}
-              className="rounded-md border border-border bg-card px-6 data-[state=open]:border-primary/40"
-            >
-              <AccordionTrigger className="gap-4 py-5 hover:no-underline">
-                <span className="grid min-w-0 flex-1 grid-cols-[auto_minmax(0,1fr)] items-center gap-4">
-                  <LineIcon icon={line.icon} />
-                  <span className="min-w-0">
-                    <span className="block font-display text-lg font-semibold">{line.title}</span>
-                    <span className="mt-0.5 block text-[0.9375rem] font-normal text-muted-foreground">
-                      {line.summary}
-                    </span>
-                  </span>
-                </span>
-              </AccordionTrigger>
-              <AccordionContent className="pb-6">
-                <div className="grid gap-8 border-t border-border pt-6 md:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
-                  <p className="text-base leading-relaxed text-muted-foreground">{line.description}</p>
-                  <div className="space-y-6">
-                    <div>
-                      <h3 className="font-mono text-xs font-bold tracking-widest text-primary uppercase">{ui.text33}</h3>
-                      <ul className="mt-3 flex flex-wrap gap-2">
-                        {line.topics.map((topic) => (
-              <li
-                            key={topic}
-                            className="rounded-sm bg-secondary px-3 py-1 text-sm text-secondary-foreground"
-                          >
-                            {topic}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                    <div>
-                      <h3 className="font-mono text-xs font-bold tracking-widest text-primary uppercase">{ui.text34}</h3>
-                      <ul className="mt-3 space-y-1.5 text-[0.9375rem] text-muted-foreground">
-                        {line.works.map((work) => (
-              <li key={work}>{work}</li>
-                        ))}
-                      </ul>
-                    </div>
+            <section key={line.title} aria-label={line.title} className="py-8">
+              <div className="grid grid-cols-[auto_minmax(0,1fr)] items-start gap-4">
+                <LineIcon icon={line.icon} />
+                <div className="min-w-0">
+                  <h3 className="font-display text-xl font-semibold">{line.title}</h3>
+                  <p className="mt-1 text-[0.9375rem] text-muted-foreground">{line.summary}</p>
+                </div>
+              </div>
+              <div className="mt-6 grid gap-8 md:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
+                <p className="text-base leading-relaxed text-muted-foreground">{line.description}</p>
+                <div className="space-y-6">
+                  <div>
+                    <h4 className="font-mono text-xs font-bold tracking-widest text-primary uppercase">{ui.text33}</h4>
+                    <ul className="mt-3 flex flex-wrap gap-2">
+                      {line.topics.map((topic) => <li key={topic} className="rounded-sm bg-secondary px-3 py-1 text-sm text-secondary-foreground">{topic}</li>)}
+                    </ul>
+                  </div>
+                  <div>
+                    <h4 className="font-mono text-xs font-bold tracking-widest text-primary uppercase">{ui.text34}</h4>
+                    <ul className="mt-3 space-y-1.5 text-[0.9375rem] text-muted-foreground">
+                      {line.works.map((work) => <li key={work}>{work}</li>)}
+                    </ul>
                   </div>
                 </div>
-              </AccordionContent>
-            </AccordionItem>
+              </div>
+            </section>
           ))}
-        </Accordion>
+        </div>
       </div>
     </>
   );

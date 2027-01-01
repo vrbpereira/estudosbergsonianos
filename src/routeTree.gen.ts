@@ -10,7 +10,6 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as AlemDaPesquisaRouteImport } from './routes/alem-da-pesquisa'
 import { Route as LinhasDePesquisaRouteImport } from './routes/linhas-de-pesquisa'
 import { Route as PesquisadoresRouteImport } from './routes/pesquisadores'
 import { Route as ReunioesRouteImport } from './routes/reunioes'
@@ -18,11 +17,6 @@ import { Route as ReunioesRouteImport } from './routes/reunioes'
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AlemDaPesquisaRoute = AlemDaPesquisaRouteImport.update({
-  id: '/alem-da-pesquisa',
-  path: '/alem-da-pesquisa',
   getParentRoute: () => rootRouteImport,
 } as any)
 const LinhasDePesquisaRoute = LinhasDePesquisaRouteImport.update({
@@ -43,14 +37,12 @@ const ReunioesRoute = ReunioesRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
-  '/alem-da-pesquisa': typeof AlemDaPesquisaRoute
   '/linhas-de-pesquisa': typeof LinhasDePesquisaRoute
   '/pesquisadores': typeof PesquisadoresRoute
   '/reunioes': typeof ReunioesRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
-  '/alem-da-pesquisa': typeof AlemDaPesquisaRoute
   '/linhas-de-pesquisa': typeof LinhasDePesquisaRoute
   '/pesquisadores': typeof PesquisadoresRoute
   '/reunioes': typeof ReunioesRoute
@@ -58,38 +50,20 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
-  '/alem-da-pesquisa': typeof AlemDaPesquisaRoute
   '/linhas-de-pesquisa': typeof LinhasDePesquisaRoute
   '/pesquisadores': typeof PesquisadoresRoute
   '/reunioes': typeof ReunioesRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths:
-    | '/'
-    | '/alem-da-pesquisa'
-    | '/linhas-de-pesquisa'
-    | '/pesquisadores'
-    | '/reunioes'
+  fullPaths: '/' | '/linhas-de-pesquisa' | '/pesquisadores' | '/reunioes'
   fileRoutesByTo: FileRoutesByTo
-  to:
-    | '/'
-    | '/alem-da-pesquisa'
-    | '/linhas-de-pesquisa'
-    | '/pesquisadores'
-    | '/reunioes'
-  id:
-    | '__root__'
-    | '/'
-    | '/alem-da-pesquisa'
-    | '/linhas-de-pesquisa'
-    | '/pesquisadores'
-    | '/reunioes'
+  to: '/' | '/linhas-de-pesquisa' | '/pesquisadores' | '/reunioes'
+  id: '__root__' | '/' | '/linhas-de-pesquisa' | '/pesquisadores' | '/reunioes'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
-  AlemDaPesquisaRoute: typeof AlemDaPesquisaRoute
   LinhasDePesquisaRoute: typeof LinhasDePesquisaRoute
   PesquisadoresRoute: typeof PesquisadoresRoute
   ReunioesRoute: typeof ReunioesRoute
@@ -102,13 +76,6 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/alem-da-pesquisa': {
-      id: '/alem-da-pesquisa'
-      path: '/alem-da-pesquisa'
-      fullPath: '/alem-da-pesquisa'
-      preLoaderRoute: typeof AlemDaPesquisaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/linhas-de-pesquisa': {
@@ -137,7 +104,6 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
-  AlemDaPesquisaRoute: AlemDaPesquisaRoute,
   LinhasDePesquisaRoute: LinhasDePesquisaRoute,
   PesquisadoresRoute: PesquisadoresRoute,
   ReunioesRoute: ReunioesRoute,
