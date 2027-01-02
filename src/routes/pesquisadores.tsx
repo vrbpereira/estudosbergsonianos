@@ -28,21 +28,10 @@ function Pesquisadores() {
       <h1 className="sr-only">{ui.text16}</h1>
       <section>
         <SectionHeading
-          title={ui.text18}
-        />
-        <div className="mt-8 divide-y divide-border">
-          {coordinators.map((person) => (
-              <PersonCard key={person.name} person={person} />
-          ))}
-        </div>
-      </section>
-
-      <section className="mt-20">
-        <SectionHeading
           title={ui.text20}
         />
         <div className="mt-8 divide-y divide-border">
-          {members.map((person) => (
+          {[...coordinators, ...members].map((person) => (
               <PersonCard key={person.name} person={person} />
           ))}
         </div>

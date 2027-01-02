@@ -22,7 +22,7 @@ export type Person = {
 export const coordinators: Array<Person & { email: string }> = [
   {
     name: "Profa. Marinê de Souza Pereira",
-    role: "Coordenadora",
+    role: "Coordenação",
     bio: "Possui graduação (2000), mestrado (2004) e doutorado (2011) em Filosofia pela Universidade de São Paulo (USP-SP). É professora de Estética no curso de Filosofia da UFABC. Desenvolve pesquisa nas áreas de Estética e Filosofia Contemporânea.",
     line: "Estética e Filosofia Contemporânea",
     email: "marine.pereira@ufabc.edu.br",

@@ -67,16 +67,15 @@ function Index() {
         <div className="mx-auto max-w-6xl px-6 py-16">
           <p className="eyebrow text-xs!">{ui.text4}</p>
           <h2 className="mt-2 text-3xl font-bold">{ui.text5}</h2>
-          <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="mt-8 space-y-2">
             {researchLines.map((line) => (
               <li key={line.title}>
                 <Link
                   to="/linhas-de-pesquisa"
-                  className="flex h-full flex-col rounded-md border border-border bg-card p-6 transition-colors hover:border-primary/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+                  className="flex items-center gap-4 py-3 text-foreground transition-colors hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
                 >
                   <LineIcon icon={line.icon} />
-                  <h3 className="mt-4 text-lg font-semibold">{line.title}</h3>
-                  <p className="mt-2 text-[0.9375rem] leading-relaxed text-muted-foreground">{line.summary}</p>
+                  <h3 className="min-w-0 text-lg font-semibold">{line.title}</h3>
                 </Link>
               </li>
             ))}

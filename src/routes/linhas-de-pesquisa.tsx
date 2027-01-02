@@ -3,6 +3,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { LineIcon } from "@/components/site/LineIcon";
 import { PageHero, SectionHeading } from "@/components/site/PageHero";
 import { useSite } from "@/components/site/useSite";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
 const description =
   "As linhas de pesquisa do GIEB: intersecções do pensamento de Bergson com ciência, neurociência, educação e estética, e a filosofia contemporânea.";
@@ -33,17 +34,20 @@ function LinhasDePesquisa() {
 
       <div className="mx-auto max-w-6xl px-6 py-16">
         <SectionHeading eyebrow={ui.text38} title={ui.text39} aside={`${researchLines.length} ${ui.text11}`} />
-        <div className="mt-8 divide-y divide-border">
+        <Accordion type="multiple" className="mt-8 space-y-4">
           {researchLines.map((line) => (
-            <section key={line.title} aria-label={line.title} className="py-8">
-              <div className="grid grid-cols-[auto_minmax(0,1fr)] items-start gap-4">
+            <AccordionItem key={line.title} value={line.icon} className="rounded-md border border-border bg-card px-6">
+              <AccordionTrigger className="gap-4 py-6 hover:no-underline">
+              <span className="grid min-w-0 grid-cols-[auto_minmax(0,1fr)] items-start gap-4">
                 <LineIcon icon={line.icon} />
-                <div className="min-w-0">
-                  <h3 className="font-display text-xl font-semibold">{line.title}</h3>
-                  <p className="mt-1 text-[0.9375rem] text-muted-foreground">{line.summary}</p>
-                </div>
-              </div>
-              <div className="mt-6 grid gap-8 md:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
+                <span className="min-w-0">
+                  <span className="block font-display text-xl font-semibold">{line.title}</span>
+                  <span className="mt-1 block text-[0.9375rem] text-muted-foreground">{line.summary}</span>
+                </span>
+              </span>
+              </AccordionTrigger>
+              <AccordionContent className="pb-6">
+              <div className="grid gap-8 md:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
                 <p className="text-base leading-relaxed text-muted-foreground">{line.description}</p>
                 <div className="space-y-6">
                   <div>
@@ -60,9 +64,10 @@ function LinhasDePesquisa() {
                   </div>
                 </div>
               </div>
-            </section>
+              </AccordionContent>
+            </AccordionItem>
           ))}
-        </div>
+        </Accordion>
       </div>
     </>
   );
