@@ -26,6 +26,7 @@ export const coordinators: Array<Person & { email: string }> = [
     bio: "Possui graduação (2000), mestrado (2004) e doutorado (2011) em Filosofia pela Universidade de São Paulo (USP-SP). É professora de Estética no curso de Filosofia da UFABC. Desenvolve pesquisa nas áreas de Estética e Filosofia Contemporânea.",
     line: "Estética e Filosofia Contemporânea",
     email: "marine.pereira@ufabc.edu.br",
+    lattes: "https://busca-cv-lattes.cnpq.br/curriculo/8664435827314548",
   },
 ];
 
@@ -33,15 +34,61 @@ const memberDescription = "Adicionar descrição, o que pesquisa, linhas de inte
 
 export const members: Person[] = [
   { name: "Aylla Johann Dias Freitas", role: "Graduação em Neurociência", bio: memberDescription },
-  { name: "Henrique Germano Assato", role: "Graduação em Filosofia", bio: memberDescription },
-  { name: "Isabela Pereira Rodrigues", role: "Graduação em Ciência da Computação e Filosofia", bio: memberDescription },
-  { name: "Júlia Andreeta Aguirre", role: "Mestrado em Filosofia", bio: memberDescription },
-  { name: "Mariana Sevikel Benesta", role: "Graduação em Planejamento Territorial", bio: memberDescription },
-  { name: "Matheus Camilo Martins", role: "Graduação em Planejamento Territorial", bio: memberDescription },
-  { name: "Matheus de Almeida Magalhães", role: "Mestrado em Filosofia", bio: memberDescription },
-  { name: "Thiago Santos de Araujo", role: "Graduação em Filosofia", bio: memberDescription },
-  { name: "Victória Rodrigues de Brito Pereira", role: "Graduação em Neurociência e Filosofia", bio: memberDescription },
-  { name: "Vitória Carvalho Pontes", role: "Graduação em Relações Internacionais", bio: memberDescription },
+  {
+    name: "Henrique Germano Assato",
+    role: "Graduação em Filosofia",
+    bio: memberDescription,
+    lattes: "https://busca-cv-lattes.cnpq.br/curriculo/5673587530156070",
+  },
+  {
+    name: "Isabela Pereira Rodrigues",
+    role: "Graduação em Ciência da Computação e Filosofia",
+    bio: memberDescription,
+    lattes: "https://busca-cv-lattes.cnpq.br/curriculo/2464514557620782",
+  },
+  {
+    name: "Júlia Andreeta Aguirre",
+    role: "Mestrado em Filosofia",
+    bio: memberDescription,
+    lattes: "https://busca-cv-lattes.cnpq.br/curriculo/0899217123275055",
+  },
+  {
+    name: "Mariana Sevikel Benesta",
+    role: "Graduação em Planejamento Territorial",
+    bio: memberDescription,
+    lattes: "https://busca-cv-lattes.cnpq.br/curriculo/7472054055090112",
+  },
+  {
+    name: "Matheus Camilo Martins",
+    role: "Graduação em Planejamento Territorial",
+    bio: memberDescription,
+    lattes: "https://busca-cv-lattes.cnpq.br/curriculo/6917793510449294",
+  },
+  {
+    name: "Matheus de Almeida Magalhães",
+    role: "Mestrado em Filosofia",
+    bio: memberDescription,
+    lattes: "https://busca-cv-lattes.cnpq.br/curriculo/7899198668343548",
+  },
+  {
+    name: "Thiago Santos de Araujo",
+    role: "Graduação em Filosofia",
+    bio: memberDescription,
+    lattes: "https://busca-cv-lattes.cnpq.br/curriculo/0068373462726097",
+  },
+  {
+    name: "Victória Rodrigues de Brito Pereira",
+    role: "Graduação em Neurociência e Filosofia",
+    bio: memberDescription,
+    email: "victoria.brito@aluno.ufabc.edu.br",
+    lattes: "https://busca-cv-lattes.cnpq.br/curriculo/5776484275573680",
+  },
+  {
+    name: "Vitória Carvalho Pontes",
+    role: "Graduação em Relações Internacionais",
+    bio: memberDescription,
+    lattes: "https://busca-cv-lattes.cnpq.br/curriculo/4230382575434433",
+  },
 ];
 
 export type ResearchLineIcon = "science" | "neuro" | "education" | "aesthetics" | "contemporary";
