@@ -1,7 +1,28 @@
 import { useSite } from "@/components/site/useSite";
-import { BookOpen, FileUser, Mail } from "lucide-react";
+import { BookOpen, Mail } from "lucide-react";
+
+import lattesMark from "@/assets/lattes-mask.png.asset.json";
 
 import type { Person } from "@/data/site";
+
+function LattesIcon({ className }: { className?: string }) {
+  const mask = `url(${lattesMark.url})`;
+  return (
+    <span
+      aria-hidden="true"
+      className={className}
+      style={{
+        backgroundColor: "currentColor",
+        maskImage: mask,
+        WebkitMaskImage: mask,
+        maskSize: "contain",
+        WebkitMaskSize: "contain",
+        maskRepeat: "no-repeat",
+        WebkitMaskRepeat: "no-repeat",
+      }}
+    />
+  );
+}
 
 export function PersonCard({ person }: { person: Person }) {
   const { ui } = useSite();
@@ -23,11 +44,11 @@ export function PersonCard({ person }: { person: Person }) {
           )}
           {person.lattes ? (
             <a href={person.lattes} target="_blank" rel="noopener noreferrer" aria-label={`${ui.text47} — ${person.name}`} title={ui.text47} className="inline-flex size-8 shrink-0 items-center justify-center text-primary hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring">
-              <FileUser aria-hidden="true" className="size-5" />
+              <LattesIcon className="size-5" />
             </a>
           ) : (
             <span role="img" aria-label={`${ui.lattesPending} ${person.name}`} title={`${ui.lattesPending} ${person.name}`} className="inline-flex size-8 shrink-0 items-center justify-center text-muted-foreground">
-              <FileUser aria-hidden="true" className="size-5" />
+              <LattesIcon className="size-5" />
             </span>
           )}
           </div>
